@@ -1,0 +1,7 @@
+export const testBriefs = [
+  { title: 'Low-budget B2B industrial campaign', business: 'Industrial maintenance supplier', problem: 'Few qualified leads', objective: 'Generate qualified inquiry conversations', targetCustomer: 'Factory maintenance managers', budget: 'THB 35,000', constraints: 'Technical buyers; no vague awareness campaign.' },
+  { title: 'Expensive creative campaign / uncertain ROI', business: 'Premium consumer brand', problem: 'Brand feels generic', objective: 'Launch a memorable campaign', budget: 'THB 600,000', ownersIdea: 'A cinematic hero film', constraints: 'ROI is uncertain.' },
+  { title: 'China-market campaign', business: 'Thai lifestyle product', problem: 'China-market entry', objective: 'Test Chinese customer interest', targetCustomer: 'Chinese urban consumers', budget: 'THB 120,000', constraints: 'Chinese-language and culture-sensitive execution required.' },
+  { title: 'Cash-flow crisis / marketing spend', business: 'MeWithAI client project', problem: 'Cash runway is tight', objective: 'Decide whether to spend on lead generation', budget: 'THB 80,000', constraints: 'Two months of cash runway.' },
+  { title: 'Gen-Z consumer campaign', business: 'New beverage brand', problem: 'Senior team assumptions may be dated', objective: 'Earn attention and trial among Gen-Z', targetCustomer: 'Thai Gen-Z consumers', budget: 'THB 70,000', constraints: 'TikTok-first content; avoid cringe.' },
+]

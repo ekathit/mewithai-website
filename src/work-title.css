@@ -1,0 +1,2 @@
+.work-title-sub{display:inline-block;font-size:.5em;letter-spacing:-.015em;white-space:nowrap}
+@media(max-width:720px){.work-title-sub{white-space:normal}}

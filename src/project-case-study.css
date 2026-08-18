@@ -1,0 +1,137 @@
+.case-study-body {
+  max-width: 640px;
+  margin-top: clamp(65px, 9vw, 120px);
+  font-size: 18px;
+  line-height: 1.85;
+}
+
+.case-study-body section {
+  margin-bottom: clamp(88px, 12vw, 170px);
+}
+
+.case-study-body h2 {
+  font-size: clamp(30px, 4vw, 54px);
+  letter-spacing: -.065em;
+  line-height: 1;
+  margin: 0 0 36px;
+}
+
+.case-study-body p {
+  margin: 0 0 30px;
+}
+
+.case-study-body blockquote {
+  font: clamp(28px, 3.5vw, 50px)/1.24 var(--serif);
+  letter-spacing: -.055em;
+  border-left: 2px solid var(--orange);
+  padding: 5px 0 5px 30px;
+  margin: clamp(55px, 8vw, 105px) 0;
+}
+
+.case-compare {
+  border-top: 1px solid var(--ink);
+  border-bottom: 1px solid var(--ink);
+  margin: 52px 0;
+  padding: 24px 0;
+}
+
+.case-compare p {
+  font: clamp(27px, 3vw, 44px)/1 var(--serif);
+  letter-spacing: -.055em;
+  margin: 0;
+}
+
+.case-compare span {
+  display: block;
+  margin: 12px 0;
+  color: var(--soft);
+  font: 11px var(--mono);
+}
+
+.case-process {
+  border-top: 1px solid var(--ink);
+  margin: 52px 0;
+}
+
+.case-process span {
+  display: block;
+  padding: 14px 0;
+  border-bottom: 1px solid var(--line);
+  font: clamp(23px, 3vw, 40px)/1 var(--serif);
+  letter-spacing: -.055em;
+}
+
+.case-process i {
+  display: block;
+  padding: 3px 8px;
+  text-align: right;
+  font: 15px var(--mono);
+}
+
+.case-flow {
+  border-top: 1px solid var(--ink);
+  margin: 52px 0;
+}
+
+.case-flow div {
+  padding: 20px 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.case-flow p {
+  margin: 0 0 10px;
+  color: var(--soft);
+  font: 11px var(--mono);
+  text-transform: uppercase;
+  letter-spacing: .08em;
+}
+
+.case-flow strong {
+  display: block;
+  font: 22px/1.35 var(--serif);
+  font-weight: 500;
+  letter-spacing: -.045em;
+}
+
+.case-flow em {
+  font-style: normal;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+html[lang='th'] .case-study-body,
+html[lang='th'] .case-study-body blockquote {
+  line-height: 1.9;
+}
+
+html[lang='th'] .case-study-body h2,
+html[lang='th'] .case-study-body blockquote,
+html[lang='th'] .case-compare p,
+html[lang='th'] .case-process span,
+html[lang='th'] .case-flow strong {
+  font-family: var(--thai), Arial, sans-serif;
+  font-style: normal;
+  letter-spacing: -.035em;
+}
+
+html[lang='th'] .case-flow p {
+  font-family: var(--sans);
+  text-transform: none;
+  letter-spacing: 0;
+}
+
+@media (max-width: 720px) {
+  .case-study-body {
+    margin-top: 55px;
+    font-size: 17px;
+  }
+
+  .case-study-body h2 {
+    font-size: 33px;
+    line-height: 1.12;
+  }
+
+  .case-study-body blockquote {
+    padding-left: 22px;
+  }
+}

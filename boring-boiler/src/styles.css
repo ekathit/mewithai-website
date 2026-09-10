@@ -530,7 +530,14 @@ small,
   color: #687763;
 }
 .table-heading p {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
   margin: 0;
+}
+.table-heading strong {
+  color: #506448;
+  font-weight: 650;
 }
 .table-heading span {
   color: #8f998b;
@@ -545,6 +552,31 @@ small,
   border-radius: 8px;
   overflow: auto;
   background: #fff;
+}
+.pagination {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 6px;
+  margin-top: 12px;
+}
+.pagination button {
+  min-width: 30px;
+  padding: 7px 10px;
+  border-color: #dce4d4;
+  background: #f8faf5;
+  color: #6b7b64;
+  font-size: 10px;
+}
+.pagination button.selected {
+  background: #e8eee2;
+  border-color: #c8d4bf;
+  color: #40553b;
+  font-weight: 700;
+}
+.pagination button:disabled {
+  opacity: 0.45;
+  cursor: default;
 }
 table {
   border-collapse: collapse;
@@ -587,22 +619,6 @@ tr:hover td {
   font-weight: 400;
   margin-top: 4px;
   max-width: 230px;
-}
-.origin-pill {
-  display: inline-block;
-  border-radius: 4px;
-  margin-top: 8px;
-  padding: 3px 6px;
-  font-size: 8px;
-  font-weight: 650;
-  letter-spacing: 0.4px;
-  line-height: 1.3;
-  color: #6e796b;
-  background: #edf0ea;
-}
-.origin-pill.historical-research {
-  color: #486b76;
-  background: #e5f0f2;
 }
 .signal-cell {
   max-width: 310px;

@@ -107,8 +107,6 @@ const activityLabels = {
   Meeting: 'ประชุม',
   Note: 'Note'
 }
-const originClass = (project) =>
-  dataOrigin(project).toLowerCase().replaceAll('_', '-')
 const label = (value) =>
   labels[value] ||
   (/^[A-Z0-9_]+$/.test(value) ? value.toLowerCase().replaceAll('_', ' ') : value)
@@ -120,6 +118,39 @@ const date = (value) =>
         year: 'numeric'
       })
     : 'ยังไม่มี'
+const displayDate = (value) =>
+  value
+    ? new Intl.DateTimeFormat('en-GB', {
+        day: '2-digit',
+        month: '2-digit',
+        year: 'numeric',
+        timeZone: 'Asia/Bangkok'
+      }).format(new Date(value))
+    : null
+const validTime = (value) => {
+  const time = value ? Date.parse(value) : NaN
+  return Number.isFinite(time) ? time : null
+}
+function latestDataUpdate(data) {
+  const scanTime = validTime(data.monitoring?.last_successful_scan_at)
+  if (scanTime)
+    return {
+      value: data.monitoring.last_successful_scan_at,
+      source: 'monitoring.last_successful_scan_at'
+    }
+  const candidates = [
+    ...data.projects.flatMap((p) => [p.updated_at, p.created_at]),
+    ...data.signals.flatMap((s) => [s.last_updated_at, s.detected_at])
+  ]
+    .map((value) => ({ value, time: validTime(value) }))
+    .filter((candidate) => candidate.time !== null)
+    .sort((a, b) => b.time - a.time)
+  if (!candidates.length) return null
+  return {
+    value: candidates[0].value,
+    source: 'latest project/signal operational timestamp'
+  }
+}
 const openAlert = (a) =>
   a.status === 'OPEN' ||
   (a.status === 'SNOOZED' && new Date(a.snoozed_until).getTime() <= Date.now())
@@ -247,10 +278,28 @@ function Login({ onLogin, authMode }) {
     </main>
   )
 }
+const PROJECT_PAGE_SIZE = 20
 function ProjectTable({ projects, data, onOpen }) {
-  return projects.length ? (
-    <div className="table-wrap">
-      <table>
+  const [page, setPage] = useState(1)
+  useEffect(() => {
+    setPage(1)
+  }, [projects.length])
+  if (!projects.length)
+    return (
+      <Empty title={data.projects.length ? 'ไม่พบโครงการ' : 'ยังไม่มีโครงการจริงในระบบ'}>
+        {data.projects.length
+          ? 'ลองค้นคำอื่น หรือเปลี่ยน stage'
+          : 'Boring Boiler จะเริ่มมีข้อมูลหลังจาก Historical Research หรือ Weekly Scan ครั้งแรก'}
+      </Empty>
+    )
+  const pageCount = Math.max(1, Math.ceil(projects.length / PROJECT_PAGE_SIZE)),
+    currentPage = Math.min(page, pageCount),
+    start = (currentPage - 1) * PROJECT_PAGE_SIZE,
+    visibleProjects = projects.slice(start, start + PROJECT_PAGE_SIZE)
+  return (
+    <>
+      <div className="table-wrap">
+        <table>
         <thead>
           <tr>
             <th>บริษัท / โครงการ</th>
@@ -261,7 +310,7 @@ function ProjectTable({ projects, data, onOpen }) {
           </tr>
         </thead>
         <tbody>
-          {projects.map((p) => {
+          {visibleProjects.map((p) => {
             const c = data.companies.find((c) => c.id === p.company_id),
               signal = data.signals
                 .filter((s) => s.project_id === p.id)
@@ -273,9 +322,6 @@ function ProjectTable({ projects, data, onOpen }) {
                     {c.name}
                     <span>{p.project_name}</span>
                   </button>
-                  <span className={`origin-pill ${originClass(p)}`}>
-                    {originLabel(p)}
-                  </span>
                 </td>
                 <td>
                   <Badge value={p.stage} />
@@ -293,14 +339,37 @@ function ProjectTable({ projects, data, onOpen }) {
             )
           })}
         </tbody>
-      </table>
-    </div>
-  ) : (
-    <Empty title={data.projects.length ? 'ไม่พบโครงการ' : 'ยังไม่มีโครงการจริงในระบบ'}>
-      {data.projects.length
-        ? 'ลองค้นคำอื่น หรือเปลี่ยน stage'
-        : 'Boring Boiler จะเริ่มมีข้อมูลหลังจาก Historical Research หรือ Weekly Scan ครั้งแรก'}
-    </Empty>
+        </table>
+      </div>
+      {pageCount > 1 && (
+        <nav className="pagination" aria-label="แบ่งหน้าโครงการ">
+          <button
+            className="text-button"
+            disabled={currentPage === 1}
+            onClick={() => setPage((p) => Math.max(1, p - 1))}
+          >
+            ←
+          </button>
+          {Array.from({ length: pageCount }, (_, index) => index + 1).map((n) => (
+            <button
+              key={n}
+              className={n === currentPage ? 'selected' : ''}
+              aria-current={n === currentPage ? 'page' : undefined}
+              onClick={() => setPage(n)}
+            >
+              {n}
+            </button>
+          ))}
+          <button
+            className="text-button"
+            disabled={currentPage === pageCount}
+            onClick={() => setPage((p) => Math.min(pageCount, p + 1))}
+          >
+            →
+          </button>
+        </nav>
+      )}
+    </>
   )
 }
 function Actions({ project, onOpen, mutate, busy }) {
@@ -339,6 +408,10 @@ function Actions({ project, onOpen, mutate, busy }) {
   )
 }
 function Dashboard({ data, onOpen, mutate, busy, showStage }) {
+  const update = latestDataUpdate(data),
+    latestUpdateText = update
+      ? `Latest update on ${displayDate(update.value)}`
+      : 'Latest update unavailable'
   const attention = data.projects.filter(
     (p) =>
       p.stage === 'CONTACT_NOW' &&
@@ -467,8 +540,9 @@ function Dashboard({ data, onOpen, mutate, busy, showStage }) {
         </div>
         <div className="table-heading">
           <p>
-            {data.projects.length} โครงการจริงที่กำลังติดตาม{' '}
+            <strong>{data.projects.length} โครงการจริงที่กำลังติดตาม</strong>
             <span>· historical research และ future live monitoring เท่านั้น</span>
+            <span>· {latestUpdateText}</span>
           </p>
           <button className="text-button" onClick={() => showStage('ALL')}>
             ดูทุกโครงการ →

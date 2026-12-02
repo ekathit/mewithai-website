@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "metadata": {
+    "name": "MeWithAI Office Project Default Layout",
+    "purpose": "Repository-backed fallback layout for /office and /office/edit when no valid browser-saved layout exists.",
+    "note": "Replace this file with the JSON downloaded by Set Current Layout as Default after the canonical office layout is recovered or rebuilt."
+  },
+  "coordinateSpace": {
+    "width": 100,
+    "height": 100,
+    "aspectRatio": 1.5
+  },
+  "floors": [
+    {
+      "id": "floor-office-canvas",
+      "room": "office_canvas",
+      "x": 0,
+      "y": 0,
+      "width": 100,
+      "height": 100,
+      "material": "warm-neutral"
+    }
+  ],
+  "navigation": {
+    "version": 1,
+    "cellSize": 2.5,
+    "cells": {}
+  },
+  "activities": {
+    "version": 1,
+    "points": []
+  },
+  "objects": []
+}

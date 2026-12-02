@@ -1,0 +1,75 @@
+{
+  "sourceSha256": "98364309d3495ff071a0b680779a46bda41774388ec632594810e690bc3db7cd",
+  "sourceSize": [
+    1536,
+    1024
+  ],
+  "sharedImportScale": 0.2883435582822086,
+  "neutralReferenceHeight": 652,
+  "frames": {
+    "walk-down-a": {
+      "sourceCrop": [
+        70,
+        70,
+        450,
+        780
+      ],
+      "sourceBodyBounds": {
+        "x": 23,
+        "y": 20,
+        "width": 335,
+        "height": 673
+      },
+      "sourceGroundAnchor": [
+        260.5,
+        763
+      ],
+      "alphaBounds": {
+        "x": 79,
+        "y": 45,
+        "width": 98,
+        "height": 196
+      },
+      "bodyBounds": {
+        "x": 80,
+        "y": 46,
+        "width": 96,
+        "height": 194
+      },
+      "removedExteriorAlphaMax": 9,
+      "sha256": "03cef10c6b3aa5b415a1326c7836012a2a99c4a12bd13d6108c792d78b8a91f5"
+    },
+    "walk-down-b": {
+      "sourceCrop": [
+        1070,
+        70,
+        1450,
+        780
+      ],
+      "sourceBodyBounds": {
+        "x": 18,
+        "y": 20,
+        "width": 337,
+        "height": 673
+      },
+      "sourceGroundAnchor": [
+        1256.5,
+        763
+      ],
+      "alphaBounds": {
+        "x": 78,
+        "y": 45,
+        "width": 100,
+        "height": 196
+      },
+      "bodyBounds": {
+        "x": 79,
+        "y": 46,
+        "width": 98,
+        "height": 194
+      },
+      "removedExteriorAlphaMax": 7,
+      "sha256": "0ac3e25ee81682beaa9b8959c6c57efa1abe073ad168c7b2ec696d6eaf857c99"
+    }
+  }
+}

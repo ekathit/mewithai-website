@@ -1,6 +1,8 @@
 node_modules/
 dist/
-tmp/
-.DS_Store
-data/store.local.json
-.env
+.env*
+.vercel/
+.local/
+output/
+.playwright-cli/
+*.log

@@ -1,0 +1,43 @@
+.ab-team-ensemble { min-width:0; width:100%; margin:0; align-self:center; }
+.ab-ensemble-stage { position:relative; width:100%; aspect-ratio:1.55; isolation:isolate; overflow:clip; background:radial-gradient(ellipse at 50% 75%,#173c514d,transparent 68%); }
+.ab-ensemble-member { position:absolute; display:block; width:34%; left:50%; bottom:0; transform:translateX(-50%); }
+.ab-ensemble-member img { display:block; width:100%; height:auto; max-width:none; mask-image:linear-gradient(#000 85%,transparent); }
+.ab-ensemble-rei { left:36%; bottom:27%; width:31%; z-index:1; filter:brightness(.83); }
+.ab-ensemble-roza { left:67%; bottom:20%; width:30%; z-index:1; filter:brightness(.83); }
+.ab-ensemble-kai { left:22%; bottom:6%; width:35%; z-index:2; filter:brightness(.92); }
+.ab-ensemble-kai img { transform:scaleX(-1); }
+.ab-ensemble-sasin { left:81%; bottom:18%; width:42%; z-index:2; filter:brightness(.92); }
+.ab-ensemble-fon { left:13%; bottom:0; width:35%; z-index:3; }
+.ab-ensemble-wilai { left:86%; bottom:0; width:33%; z-index:3; }
+.ab-ensemble-rapee { left:50%; bottom:0; width:45%; z-index:4; }
+.ab-team-ensemble figcaption { color:#b9cfdf; font-size:12px; line-height:1.7; text-align:center; margin:12px 0 0; }
+@media(max-width:600px) {
+ .ab-ensemble-stage { aspect-ratio:1.15; }
+ .ab-ensemble-fon,.ab-ensemble-wilai { display:none; }
+ .ab-ensemble-rei { left:31%; bottom:30%; width:42%; }
+ .ab-ensemble-roza { left:70%; bottom:30%; width:40%; }
+ .ab-ensemble-kai { left:20%; bottom:7%; width:44%; }
+ .ab-ensemble-sasin { left:81%; bottom:7%; width:53%; }
+ .ab-ensemble-fon { left:14%; width:40%; }
+ .ab-ensemble-wilai { left:87%; width:37%; }
+ .ab-ensemble-rapee { width:58%; }
+}
+
+/* Keep each portrait anchored and preserve Kai's existing mirror transform. */
+.ab-ensemble-member img { transform-origin:center bottom; transition:filter 200ms ease,scale 200ms ease; }
+@media(hover:hover) and (pointer:fine) {
+ .ab-ensemble-member.is-hovered img { filter:brightness(1.03); scale:1.025; }
+}
+@media(prefers-reduced-motion:reduce) {
+ .ab-ensemble-member img { transition:none; }
+ .ab-ensemble-member.is-hovered img { scale:1; }
+}
+
+/* Decorative office layers stay below the existing portrait stack. */
+.ab-office-background{position:absolute;inset:0;z-index:0;pointer-events:none;overflow:hidden}
+.ab-office-scene{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;opacity:0;transition:opacity 1250ms ease;pointer-events:none}
+.ab-office-scene[data-active='true']{opacity:1}
+.ab-office-background::after{content:'';position:absolute;inset:0;background:linear-gradient(90deg,var(--mwa-surface),transparent 14%,transparent 94%,var(--mwa-surface)),linear-gradient(0deg,var(--mwa-surface),transparent 26%,transparent 90%,var(--mwa-surface)),linear-gradient(90deg,#04132655,#04132614 60%);pointer-events:none}
+@media(max-width:1000px){.ab-office-scene{object-position:58% center}}
+@media(max-width:600px){.ab-office-scene{object-position:64% center}}
+@media(prefers-reduced-motion:reduce){.ab-office-scene{transition:none}}

@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="384" height="380" viewBox="0 0 384 380" fill="none">
+  <defs>
+    <linearGradient id="rim" x1="60" y1="38" x2="322" y2="336" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#8AF5FF"/>
+      <stop offset=".46" stop-color="#23CDEB"/>
+      <stop offset="1" stop-color="#8D80E9"/>
+    </linearGradient>
+    <linearGradient id="node" x1="-25" y1="-32" x2="28" y2="38" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#154561"/>
+      <stop offset="1" stop-color="#0A203D"/>
+    </linearGradient>
+    <linearGradient id="disc" x1="144" y1="131" x2="242" y2="253" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#B9FAFF"/>
+      <stop offset=".55" stop-color="#5FE1F1"/>
+      <stop offset="1" stop-color="#75A7EC"/>
+    </linearGradient>
+    <linearGradient id="person" x1="-14" y1="-22" x2="19" y2="26" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#C7FBFF"/>
+      <stop offset="1" stop-color="#53D6EB"/>
+    </linearGradient>
+    <g id="customer">
+      <circle cy="3" r="38" fill="#020D24" fill-opacity=".4"/>
+      <circle r="38" fill="url(#node)" stroke="url(#rim)" stroke-width="3"/>
+      <circle r="31" stroke="#72E9F7" stroke-opacity=".12" stroke-width="1.5"/>
+      <circle cy="-12" r="10" fill="url(#person)"/>
+      <path d="M-22 24v-5C-22 8-13 2-4 1l4 8 4-8c9 1 18 7 18 18v5Z" fill="url(#person)"/>
+      <path d="m0 9-3 6 3 8 3-8Z" fill="#153751"/>
+    </g>
+  </defs>
+
+  <!-- Six customer relationships connect directly to the CRM hub. -->
+  <g stroke="url(#rim)" stroke-width="4" stroke-linecap="round">
+    <path d="M192 190V53M192 190l121-68M192 190l121 68M192 190v137M192 190 71 258M192 190 71 122"/>
+  </g>
+  <g stroke="#74DAF0" stroke-opacity=".18" stroke-width="2">
+    <path d="m192 53 121 69v136l-121 69-121-69V122Z"/>
+  </g>
+
+  <use href="#customer" transform="translate(192 53)"/>
+  <use href="#customer" transform="translate(313 122)"/>
+  <use href="#customer" transform="translate(313 258)"/>
+  <use href="#customer" transform="translate(192 327)"/>
+  <use href="#customer" transform="translate(71 258)"/>
+  <use href="#customer" transform="translate(71 122)"/>
+
+  <circle cx="192" cy="195" r="78" fill="#020D24" fill-opacity=".6"/>
+  <circle cx="192" cy="190" r="78" fill="#123D60" stroke="url(#rim)" stroke-width="4"/>
+  <circle cx="192" cy="190" r="69" fill="url(#disc)"/>
+  <circle cx="192" cy="190" r="63" stroke="#D4FCFF" stroke-opacity=".5" stroke-width="1.5"/>
+  <text x="192" y="210" text-anchor="middle" fill="#073048" font-family="Arial, Helvetica, sans-serif" font-size="58" font-weight="700" letter-spacing="-2">CRM</text>
+</svg>

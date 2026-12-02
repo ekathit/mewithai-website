@@ -1,0 +1,642 @@
+{
+  "auditDate": "2026-12-01",
+  "sources": [
+    {
+      "id": "selected-packages",
+      "sha256": "4f45d0a7046dfe59030a6bf660a3fcf68b35436909477ef128088085cfe68450",
+      "evidenceDate": "2026-12-01"
+    },
+    {
+      "id": "business-registry",
+      "sha256": "6f587e7c0af7989e0b994c390c3dcdbfd8f6bc97702fc31eca2ae0bb9c384dcc",
+      "evidenceDate": "2026-12-01"
+    },
+    {
+      "id": "pm-catalog",
+      "sha256": "aa9b318c6af945de6fa18cf5f9d59e3c4ca173bbb8541c6c0cf84f69307ccbec",
+      "evidenceDate": "2026-12-01"
+    },
+    {
+      "id": "compile-inputs",
+      "sha256": "a11a846273cc96e045a255a57bd11cb9f4eb912f821d4301497b3b830feb3d12",
+      "evidenceDate": "2026-12-01"
+    },
+    {
+      "id": "build-definition",
+      "sha256": "231e18e2a6c4d347da4be64bd522661f5b8088dbf6215f1cef8388f166ef8d68",
+      "evidenceDate": "2026-12-01"
+    },
+    {
+      "id": "creative-adapter",
+      "sha256": "c84ac4568af787f63d644588747301d0241c5f4f05274c3d0e007ebc50f5da6c",
+      "evidenceDate": "2026-12-01"
+    },
+    {
+      "id": "creative-result",
+      "sha256": "e5f4ff7c6172028d5816e615d5a8f6eb6fb5d9e3b6a2639706c47c657e42ac26",
+      "evidenceDate": "2026-11-26"
+    },
+    {
+      "id": "creative-audits",
+      "sha256": "6870e7ab4e1f3c578a9afd4ab96b1c1b88c5954a351d76583345f9aa2de09040",
+      "evidenceDate": "2026-11-26"
+    },
+    {
+      "id": "creative-report",
+      "sha256": "c557d76fcecbc8cffb5f2a374ede8f71a4f4f79db328e7fe382f27c781e9058e",
+      "evidenceDate": "2026-11-26"
+    },
+    {
+      "id": "creative-source-check",
+      "sha256": "15266964642877337d9f19c280ef428c5f0ed8f894159afcdb19bacad4da6549",
+      "evidenceDate": "2026-11-26"
+    },
+    {
+      "id": "research-routing",
+      "sha256": "3dda8af6be10d02382b5dc27c89051f9557d9ec8faeac477e76a720f9447f54b",
+      "evidenceDate": "2026-12-01"
+    },
+    {
+      "id": "research-adapter",
+      "sha256": "d46dfc8ab70ec71d2214322d8d264a1244093e2cc771429ef57dd0f62cc306b0",
+      "evidenceDate": "2026-12-01"
+    },
+    {
+      "id": "mailbutler",
+      "sha256": "2854e5c4ce87c23cc254f488fa313e7b80e26aad538008d966976e1fdca4196d",
+      "evidenceDate": "2026-12-01"
+    },
+    {
+      "id": "media-tools",
+      "sha256": "a82dd40eb8bcffd9e309cbaa30f7dd7c5da28a3d7322bcc3e73bbb1ca0f5891f",
+      "evidenceDate": "2026-12-01"
+    },
+    {
+      "id": "fon-result",
+      "sha256": "bcac73f6ab46ce44c2ae26bf952a59031c7e1e89c7510eed587663c74c540251",
+      "evidenceDate": "2026-11-26"
+    },
+    {
+      "id": "fon-report",
+      "sha256": "9ae378b7995f2bb2ec75765e8277b487e95da04b10cfd08d813da8d09d4b702d",
+      "evidenceDate": "2026-11-26"
+    },
+    {
+      "id": "root-inventory",
+      "sha256": "a98925e28550950f548cd46cec47ca7e06b5003813ae586e0719b39a4358eb51",
+      "evidenceDate": "2026-12-01"
+    },
+    {
+      "id": "root-matrix",
+      "sha256": "445ffb4bda26de703cabcadb1833440047bc78ac660004d9777d0fa0bcd84b50",
+      "evidenceDate": "2026-12-01"
+    },
+    {
+      "id": "root-completion",
+      "sha256": "e399569b19c17b7abfdf9749f194aefb8e84d0513128db6b80b80ae8c93edfcb",
+      "evidenceDate": "2026-12-01"
+    },
+    {
+      "id": "host-plugin-inventory",
+      "sha256": "5fea0b84836fada31da523da1514ad5cf4ee9135acefecdab6d9ea40c505e08a",
+      "evidenceDate": "2026-12-01"
+    },
+    {
+      "id": "extension-inventory",
+      "sha256": "92991c08ab5da7a1680a52c975a7f8079ba96385f7dfe609c658a1c7cb2e5eb2",
+      "evidenceDate": "2026-12-01"
+    },
+    {
+      "id": "grill-resources",
+      "sha256": "caaf8b8de1684f96e26b28f3c29189db5c89cce4b73e1c93d86164f66ef88637",
+      "evidenceDate": "2026-12-01"
+    },
+    {
+      "id": "mailbutler-resource",
+      "sha256": "2039818a3306d2bbb5d42a4bd9e9b6a22a19a8f3f48e2c2936f5567f523d288b",
+      "evidenceDate": "2026-12-01"
+    },
+    {
+      "id": "creative-manifest",
+      "sha256": "3eb3b234f1f4dc1cd351c0b0a0cd4b43b6b963a529c96537e407463676fd3fa2",
+      "evidenceDate": "2026-12-01"
+    },
+    {
+      "id": "media-config",
+      "sha256": "04d05ec0a55df9234ca099a4aba32d3b503a996bc310e22574375b2b5a61eaf2",
+      "evidenceDate": "2026-12-01"
+    },
+    {
+      "id": "ea-public-profile-20261201",
+      "sha256": "30d1d1f384f69c9d5cec4f5d3efaee2fdf0d5630f4915e326da8ab00dc5557df",
+      "evidenceDate": "2026-12-01"
+    },
+    {
+      "id": "ea-kai-ponytail-profile-20261201",
+      "sha256": "f1c7f7b7fb1437dd370c700ac2ec4be50e03d9ac4fecd013f616fded5332f4c2",
+      "evidenceDate": "2026-12-01"
+    }
+  ],
+  "toolEvidence": [
+    {
+      "employeeId": "rapee",
+      "toolName": "Grill-me",
+      "publicStatus": "assigned",
+      "assignmentSources": [
+        "business-registry"
+      ],
+      "installationSources": [
+        "grill-resources"
+      ],
+      "runtimeEvidence": [],
+      "scope": "Structured questions for scope and requirements review."
+    },
+    {
+      "employeeId": "sasin",
+      "toolName": "Grill-me",
+      "publicStatus": "assigned",
+      "assignmentSources": [
+        "business-registry"
+      ],
+      "installationSources": [
+        "grill-resources"
+      ],
+      "runtimeEvidence": [],
+      "scope": "Structured questions for scope and requirements review."
+    },
+    {
+      "employeeId": "rapee",
+      "toolName": "Find Skills",
+      "publicStatus": "assigned",
+      "assignmentSources": [
+        "selected-packages"
+      ],
+      "installationSources": [
+        "selected-packages"
+      ],
+      "runtimeEvidence": [],
+      "scope": "Find skill metadata for approved public keywords; no automatic installation."
+    },
+    {
+      "employeeId": "kai",
+      "toolName": "DOCX & XLSX Skills",
+      "publicStatus": "assigned",
+      "assignmentSources": [
+        "selected-packages"
+      ],
+      "installationSources": [
+        "selected-packages"
+      ],
+      "runtimeEvidence": [],
+      "scope": "Guidance for internal document and spreadsheet drafts."
+    },
+    {
+      "employeeId": "rei",
+      "toolName": "DOCX & XLSX Skills",
+      "publicStatus": "assigned",
+      "assignmentSources": [
+        "selected-packages"
+      ],
+      "installationSources": [
+        "selected-packages"
+      ],
+      "runtimeEvidence": [],
+      "scope": "Guidance for internal document and spreadsheet drafts."
+    },
+    {
+      "employeeId": "kai",
+      "toolName": "Matt Pocock Skills",
+      "publicStatus": "assigned",
+      "assignmentSources": [
+        "selected-packages"
+      ],
+      "installationSources": [
+        "selected-packages"
+      ],
+      "runtimeEvidence": [],
+      "scope": "Text guidance for debugging, test design and code review."
+    },
+    {
+      "employeeId": "rei",
+      "toolName": "Matt Pocock Skills",
+      "publicStatus": "assigned",
+      "assignmentSources": [
+        "selected-packages"
+      ],
+      "installationSources": [
+        "selected-packages"
+      ],
+      "runtimeEvidence": [],
+      "scope": "Text guidance for debugging, test design and code review."
+    },
+    {
+      "employeeId": "sasin",
+      "toolName": "Matt Pocock Skills",
+      "publicStatus": "assigned",
+      "assignmentSources": [
+        "selected-packages"
+      ],
+      "installationSources": [
+        "selected-packages"
+      ],
+      "runtimeEvidence": [],
+      "scope": "Text guidance for debugging, test design and code review."
+    },
+    {
+      "employeeId": "kai",
+      "toolName": "UX UI Pro Max",
+      "publicStatus": "assigned",
+      "assignmentSources": [
+        "selected-packages"
+      ],
+      "installationSources": [
+        "selected-packages"
+      ],
+      "runtimeEvidence": [],
+      "scope": "Design-system, usability and accessibility guidance."
+    },
+    {
+      "employeeId": "rei",
+      "toolName": "UX UI Pro Max",
+      "publicStatus": "assigned",
+      "assignmentSources": [
+        "selected-packages"
+      ],
+      "installationSources": [
+        "selected-packages"
+      ],
+      "runtimeEvidence": [],
+      "scope": "Design-system, usability and accessibility guidance."
+    },
+    {
+      "employeeId": "yuna",
+      "toolName": "UX UI Pro Max",
+      "publicStatus": "assigned",
+      "assignmentSources": [
+        "selected-packages"
+      ],
+      "installationSources": [
+        "selected-packages"
+      ],
+      "runtimeEvidence": [],
+      "scope": "Design-system, usability and accessibility guidance."
+    },
+    {
+      "employeeId": "yuna",
+      "toolName": "Taste",
+      "publicStatus": "assigned",
+      "assignmentSources": [
+        "selected-packages"
+      ],
+      "installationSources": [
+        "selected-packages"
+      ],
+      "runtimeEvidence": [],
+      "scope": "Visual critique and interface quality guidance."
+    },
+    {
+      "employeeId": "yuna",
+      "toolName": "Shot Director",
+      "publicStatus": "runtimeVerified",
+      "assignmentSources": [
+        "creative-adapter"
+      ],
+      "installationSources": [
+        "creative-manifest",
+        "creative-adapter"
+      ],
+      "runtimeEvidence": [
+        "creative-result",
+        "creative-audits",
+        "creative-report"
+      ],
+      "scope": "Text planning for shots, framing and visual continuity."
+    },
+    {
+      "employeeId": "fon",
+      "toolName": "Shot Director",
+      "publicStatus": "runtimeVerified",
+      "assignmentSources": [
+        "creative-adapter"
+      ],
+      "installationSources": [
+        "creative-manifest",
+        "creative-adapter"
+      ],
+      "runtimeEvidence": [
+        "creative-result",
+        "creative-audits",
+        "creative-report"
+      ],
+      "scope": "Text planning for shots, framing and visual continuity."
+    },
+    {
+      "employeeId": "yuna",
+      "toolName": "Still to Film",
+      "publicStatus": "assigned",
+      "assignmentSources": [
+        "creative-adapter"
+      ],
+      "installationSources": [
+        "creative-manifest",
+        "creative-adapter"
+      ],
+      "runtimeEvidence": [],
+      "scope": "Text planning for turning still images into shot sequences."
+    },
+    {
+      "employeeId": "fon",
+      "toolName": "Still to Film",
+      "publicStatus": "assigned",
+      "assignmentSources": [
+        "creative-adapter"
+      ],
+      "installationSources": [
+        "creative-manifest",
+        "creative-adapter"
+      ],
+      "runtimeEvidence": [],
+      "scope": "Text planning for turning still images into shot sequences."
+    },
+    {
+      "employeeId": "sirichok",
+      "toolName": "Business Feasibility",
+      "publicStatus": "assigned",
+      "assignmentSources": [
+        "business-registry"
+      ],
+      "installationSources": [],
+      "runtimeEvidence": [],
+      "scope": "Feasibility, cost and break-even analysis using supplied figures."
+    },
+    {
+      "employeeId": "sirichok",
+      "toolName": "Exa",
+      "publicStatus": "runtimeVerified",
+      "assignmentSources": [
+        "research-routing",
+        "research-adapter"
+      ],
+      "installationSources": [
+        "build-definition"
+      ],
+      "runtimeEvidence": [
+        "creative-result",
+        "creative-report"
+      ],
+      "scope": "Public web research for explicitly addressed meeting requests."
+    },
+    {
+      "employeeId": "tao",
+      "toolName": "Exa",
+      "publicStatus": "runtimeVerified",
+      "assignmentSources": [
+        "research-routing",
+        "research-adapter"
+      ],
+      "installationSources": [
+        "build-definition"
+      ],
+      "runtimeEvidence": [
+        "creative-result",
+        "creative-report"
+      ],
+      "scope": "Public web research for explicitly addressed meeting requests."
+    },
+    {
+      "employeeId": "tao",
+      "toolName": "Source Verification",
+      "publicStatus": "assigned",
+      "assignmentSources": [
+        "business-registry"
+      ],
+      "installationSources": [],
+      "runtimeEvidence": [],
+      "scope": "Guidance for source provenance, dates and evidence strength."
+    },
+    {
+      "employeeId": "fon",
+      "toolName": "FFmpeg & FFprobe",
+      "publicStatus": "runtimeVerified",
+      "assignmentSources": [
+        "media-tools",
+        "build-definition"
+      ],
+      "installationSources": [
+        "media-config",
+        "media-tools"
+      ],
+      "runtimeEvidence": [
+        "fon-result",
+        "fon-report"
+      ],
+      "scope": "Render and inspect supported schematic animatic previews."
+    },
+    {
+      "employeeId": "wilai",
+      "toolName": "Mailbutler",
+      "publicStatus": "assigned",
+      "assignmentSources": [
+        "business-registry",
+        "mailbutler"
+      ],
+      "installationSources": [
+        "mailbutler-resource",
+        "mailbutler"
+      ],
+      "runtimeEvidence": [],
+      "scope": "Read-only email triage from task-authorized snapshots."
+    },
+    {
+      "employeeId": "wilai",
+      "toolName": "Customer Follow-up Draft",
+      "publicStatus": "assigned",
+      "assignmentSources": [
+        "business-registry"
+      ],
+      "installationSources": [],
+      "runtimeEvidence": [],
+      "scope": "Draft follow-ups from supplied facts for review."
+    },
+    {
+      "employeeId": "sasin",
+      "toolName": "Pre-mortem Analysis",
+      "publicStatus": "assigned",
+      "assignmentSources": [
+        "business-registry"
+      ],
+      "installationSources": [],
+      "runtimeEvidence": [],
+      "scope": "Review plausible failure modes and validation steps."
+    },
+    {
+      "employeeId": "roza",
+      "toolName": "Screenwriting Dialogue",
+      "publicStatus": "runtimeVerified",
+      "assignmentSources": [
+        "creative-adapter"
+      ],
+      "installationSources": [
+        "creative-manifest",
+        "creative-adapter"
+      ],
+      "runtimeEvidence": [
+        "creative-result",
+        "creative-audits",
+        "creative-report"
+      ],
+      "scope": "Text guidance for screenplay dialogue and character intent."
+    },
+    {
+      "employeeId": "roza",
+      "toolName": "Story Structure",
+      "publicStatus": "assigned",
+      "assignmentSources": [
+        "creative-adapter"
+      ],
+      "installationSources": [
+        "creative-manifest",
+        "creative-adapter"
+      ],
+      "runtimeEvidence": [],
+      "scope": "Text guidance for causal beats and screenplay structure."
+    },
+    {
+      "employeeId": "rapee",
+      "toolName": "Founder Skill",
+      "publicStatus": "assigned",
+      "assignmentSources": [
+        "ea-public-profile-20261201"
+      ],
+      "installationSources": [],
+      "runtimeEvidence": [],
+      "scope": "Define business goals, prioritize work and coordinate the team. Website profile assignment requested by EA; native app availability not verified."
+    },
+    {
+      "employeeId": "fon",
+      "toolName": "OpenArt",
+      "publicStatus": "assigned",
+      "assignmentSources": [
+        "ea-public-profile-20261201"
+      ],
+      "installationSources": [],
+      "runtimeEvidence": [],
+      "scope": "Image and video creation plugin for content and brand media. Website profile assignment requested by EA; native app availability not verified."
+    },
+    {
+      "employeeId": "kai",
+      "toolName": "Ponytail",
+      "publicStatus": "assigned",
+      "assignmentSources": [
+        "ea-kai-ponytail-profile-20261201"
+      ],
+      "installationSources": [],
+      "runtimeEvidence": [],
+      "scope": "User-requested public profile assignment: simple code, focused changes and avoiding unnecessary complexity. Existing host guidance does not verify a native app binding."
+    }
+  ],
+  "packageVerification": [
+    {
+      "id": "karpathy",
+      "employees": [
+        "kai",
+        "rei",
+        "rapee"
+      ],
+      "blocked": true,
+      "pinnedFileCount": 0,
+      "allPinnedFilesMatch": false
+    },
+    {
+      "id": "matt-pocock",
+      "employees": [
+        "kai",
+        "rei",
+        "sasin"
+      ],
+      "blocked": false,
+      "pinnedFileCount": 10,
+      "allPinnedFilesMatch": true
+    },
+    {
+      "id": "ui-ux-pro-max",
+      "employees": [
+        "yuna",
+        "kai",
+        "rei"
+      ],
+      "blocked": false,
+      "pinnedFileCount": 82,
+      "allPinnedFilesMatch": true
+    },
+    {
+      "id": "taste",
+      "employees": [
+        "yuna"
+      ],
+      "blocked": false,
+      "pinnedFileCount": 1632,
+      "allPinnedFilesMatch": true
+    },
+    {
+      "id": "anthropic-xlsx",
+      "employees": [
+        "yuna",
+        "kai",
+        "rei",
+        "sasin",
+        "rapee"
+      ],
+      "blocked": false,
+      "pinnedFileCount": 53,
+      "allPinnedFilesMatch": true
+    },
+    {
+      "id": "anthropic-docx",
+      "employees": [
+        "yuna",
+        "kai",
+        "rei",
+        "sasin",
+        "rapee"
+      ],
+      "blocked": false,
+      "pinnedFileCount": 61,
+      "allPinnedFilesMatch": true
+    },
+    {
+      "id": "find-skills",
+      "employees": [
+        "rapee"
+      ],
+      "blocked": false,
+      "pinnedFileCount": 3,
+      "allPinnedFilesMatch": true
+    }
+  ],
+  "runtimeSummary": {
+    "freshCallsPerformed": 0
+  },
+  "installedMediaVerification": {
+    "ffmpeg": {
+      "pinnedHashMatches": true
+    },
+    "ffprobe": {
+      "pinnedHashMatches": true
+    }
+  },
+  "creativeResourceVerification": {
+    "shot-director": {
+      "matchesSourceDefinition": true
+    },
+    "still-to-film": {
+      "matchesSourceDefinition": true
+    },
+    "sw-dialogue": {
+      "matchesSourceDefinition": true
+    },
+    "sw-story-structure": {
+      "matchesSourceDefinition": true
+    }
+  }
+}

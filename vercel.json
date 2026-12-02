@@ -3,10 +3,180 @@
   "framework": "vite",
   "buildCommand": "npm run build",
   "outputDirectory": "dist",
+  "regions": ["sin1"],
   "rewrites": [
     {
-      "source": "/((?!api/).*)",
-      "destination": "/index.html"
+      "source": "/api/:path*",
+      "destination": "/api/gateway?route=:path*"
+    },
+    {
+      "source": "/solutions",
+      "destination": "/solutions/index.html"
+    },
+    {
+      "source": "/works",
+      "destination": "/works/index.html"
+    },
+    {
+      "source": "/about-us",
+      "destination": "/about-us/index.html"
+    },
+    {
+      "source": "/contact",
+      "destination": "/contact/index.html"
+    },
+    {
+      "source": "/quote",
+      "destination": "/quote/index.html"
+    },
+    {
+      "source": "/book",
+      "destination": "/book/index.html"
+    },
+    {
+      "source": "/book/preview",
+      "destination": "/book/preview/index.html"
+    },
+    {
+      "source": "/thoughts",
+      "destination": "/thoughts/index.html"
+    },
+    {
+      "source": "/about-me",
+      "destination": "/about-me/index.html"
+    },
+    {
+      "source": "/build",
+      "destination": "/build/index.html"
+    },
+    {
+      "source": "/story",
+      "destination": "/story/index.html"
+    },
+    {
+      "source": "/works/gov-lead",
+      "destination": "/works/gov-lead/index.html"
+    },
+    {
+      "source": "/work",
+      "destination": "/work/index.html"
+    },
+    {
+      "source": "/store",
+      "destination": "/store/index.html"
+    },
+    {
+      "source": "/about",
+      "destination": "/about/index.html"
+    },
+    {
+      "source": "/talk",
+      "destination": "/talk/index.html"
+    },
+    {
+      "source": "/talk/interpreter",
+      "destination": "/talk/interpreter/index.html"
+    },
+    {
+      "source": "/store/credits",
+      "destination": "/store/credits/index.html"
+    },
+    {
+      "source": "/cart",
+      "destination": "/cart/index.html"
+    },
+    {
+      "source": "/checkout",
+      "destination": "/checkout/index.html"
+    },
+    {
+      "source": "/admin",
+      "destination": "/admin/index.html"
+    },
+    {
+      "source": "/ai-team",
+      "destination": "/ai-team/index.html"
+    },
+    {
+      "source": "/office",
+      "destination": "/office/index.html"
+    },
+    {
+      "source": "/office/edit",
+      "destination": "/office/edit/index.html"
+    },
+    {
+      "source": "/legacy-home",
+      "destination": "/legacy-home/index.html"
+    },
+    {
+      "source": "/store/ai-digital-partner-2026/ebook",
+      "destination": "/store/ai-digital-partner-2026/ebook/index.html"
+    },
+    {
+      "source": "/store/ai-digital-partner-2026/preview",
+      "destination": "/store/ai-digital-partner-2026/preview/index.html"
+    },
+    {
+      "source": "/thoughts/the-brief-was-simple-i-like-red",
+      "destination": "/thoughts/the-brief-was-simple-i-like-red/index.html"
+    },
+    {
+      "source": "/thoughts/many-stories-knowing-what-to-leave-out",
+      "destination": "/thoughts/many-stories-knowing-what-to-leave-out/index.html"
+    },
+    {
+      "source": "/thoughts/what-i-do-before-ai-writes-code",
+      "destination": "/thoughts/what-i-do-before-ai-writes-code/index.html"
+    },
+    {
+      "source": "/thoughts/why-removing-information-is-harder",
+      "destination": "/thoughts/why-removing-information-is-harder/index.html"
+    },
+    {
+      "source": "/thoughts/a-website-should-answer-customer-questions",
+      "destination": "/thoughts/a-website-should-answer-customer-questions/index.html"
+    },
+    {
+      "source": "/thoughts/excel-files-nobody-wants-to-touch",
+      "destination": "/thoughts/excel-files-nobody-wants-to-touch/index.html"
+    },
+    {
+      "source": "/thoughts/why-is-my-money-always-gone",
+      "destination": "/thoughts/why-is-my-money-always-gone/index.html"
+    },
+    {
+      "source": "/thoughts/everyone-said-their-part-was-done",
+      "destination": "/thoughts/everyone-said-their-part-was-done/index.html"
+    },
+    {
+      "source": "/thoughts/hardest-part-of-automation",
+      "destination": "/thoughts/hardest-part-of-automation/index.html"
+    },
+    {
+      "source": "/thoughts/if-i-have-to-remember-it-every-day",
+      "destination": "/thoughts/if-i-have-to-remember-it-every-day/index.html"
+    },
+    {
+      "source": "/thoughts/project-update-is-not-project-visibility",
+      "destination": "/thoughts/project-update-is-not-project-visibility/index.html"
+    },
+    {
+      "source": "/thoughts/i-didnt-need-another-spreadsheet",
+      "destination": "/thoughts/i-didnt-need-another-spreadsheet/index.html"
+    },
+    {
+      "source": "/thoughts/too-lazy-to-do-the-normal-thing",
+      "destination": "/thoughts/too-lazy-to-do-the-normal-thing/index.html"
+    },
+    {
+      "source": "/insights",
+      "destination": "/insights/index.html"
+    },
+    {
+      "source": "/insights/why-one-quotation-takes-an-hour",
+      "destination": "/insights/why-one-quotation-takes-an-hour/index.html"
     }
-  ]
+  ],
+  "trailingSlash": false
 }

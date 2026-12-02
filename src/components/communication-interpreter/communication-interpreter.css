@@ -1,0 +1,195 @@
+.talk-page{padding:clamp(40px,4vw,56px) 7.2vw clamp(58px,6vw,92px);background:radial-gradient(circle at 88% 0%,rgba(173,205,210,.18),transparent 32vw),linear-gradient(180deg,rgba(255,255,255,.58),rgba(247,246,242,.35))}
+.talk-page .communication-interpreter-section{margin-top:0;padding-top:0;border-top:0}
+.communication-interpreter-section{padding:clamp(64px,8vw,120px) 0 0;border-top:1px solid var(--line);margin-top:clamp(38px,5vw,72px)}
+.communication-tool-header{position:relative;display:grid;grid-template-columns:minmax(280px,.9fr) minmax(260px,.75fr) auto;align-items:start;gap:clamp(24px,6vw,110px);margin-bottom:clamp(18px,2.4vw,30px);padding:clamp(26px,4.2vw,58px) 0 clamp(18px,3vw,38px)}
+.communication-tool-header::after{content:'';position:absolute;right:3%;top:0;width:clamp(190px,26vw,430px);height:clamp(150px,22vw,350px);border-radius:55% 45% 50% 50%;background:radial-gradient(circle at 38% 40%,rgba(122,177,255,.2),transparent 34%),radial-gradient(circle at 64% 55%,rgba(255,178,190,.22),transparent 36%);filter:blur(2px);opacity:.75;pointer-events:none;z-index:0}
+.communication-tool-header>*{position:relative;z-index:1}
+.communication-tool-header h1{font-size:clamp(58px,8.4vw,132px);line-height:.9;letter-spacing:-.082em;margin:0}
+.communication-tool-header p{margin:16px 0 0;color:var(--soft);font-size:clamp(16px,1.35vw,21px);line-height:1.45;font-weight:400;white-space:pre-line}
+.communication-tool-header button{display:inline-flex;align-items:center;justify-content:center;min-height:34px;border:1px solid rgba(24,24,23,.28);border-radius:999px;background:rgba(255,255,255,.32);padding:0 13px;font:12px var(--mono);color:var(--ink);cursor:pointer}
+.communication-tool-header button:hover{background:rgba(24,24,23,.05)}
+.communication-hero-note{align-self:center;padding-left:clamp(18px,3vw,58px);border-left:1px solid rgba(24,24,23,.16)}
+.communication-hero-note p{margin:0;color:rgba(24,24,23,.58);font-size:clamp(16px,1.4vw,22px);line-height:1.55;white-space:pre-line}
+.communication-quick-start{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin:0 0 clamp(18px,2vw,26px)}
+.communication-quick-start p{margin:0;font:12px var(--mono);letter-spacing:.07em;text-transform:uppercase;color:var(--soft)}
+.communication-quick-start div{display:flex;gap:8px;flex-wrap:wrap}
+.communication-quick-start button{border:1px solid rgba(24,24,23,.12);border-radius:999px;background:rgba(255,255,255,.5);padding:8px 12px;color:rgba(24,24,23,.74);font:13px var(--sans);cursor:pointer}
+.communication-quick-start button:hover{border-color:rgba(24,24,23,.34);background:rgba(255,255,255,.86);color:var(--ink)}
+.communication-interpreter-heading{display:grid;grid-template-columns:minmax(105px,.18fr) minmax(0,1fr) auto;gap:clamp(20px,4vw,64px);align-items:start;margin-bottom:clamp(34px,4.5vw,58px)}
+.communication-interpreter-heading h2{font-size:clamp(36px,5vw,74px);line-height:1.03;letter-spacing:-.072em;margin:0;max-width:900px}
+.communication-interpreter-heading h2 span{display:block;font:12px var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--soft);margin-bottom:16px}
+.communication-interpreter-heading div>p{max-width:600px;margin:22px 0 0;color:var(--soft);font-size:clamp(15px,1.2vw,18px);line-height:1.6}
+.communication-trial-badge{border:1px solid rgba(24,24,23,.16);border-radius:999px;padding:8px 12px;font:11px var(--mono);letter-spacing:.04em;color:var(--soft);white-space:nowrap;background:rgba(255,255,255,.42)}
+.communication-demo{display:grid;grid-template-columns:1fr;gap:0;background:transparent;border:0}
+.communication-field,.communication-profile,.interpretation-empty-state{background:rgba(255,253,248,.86);padding:clamp(18px,2vw,28px);border:1px solid rgba(24,24,23,.08);box-shadow:0 20px 60px rgba(24,24,23,.055)}
+.communication-field{display:flex;flex-direction:column;gap:12px;border-radius:24px}
+.communication-profile-sender{background:linear-gradient(180deg,rgba(231,241,255,.9),rgba(248,251,255,.88))}
+.communication-profile-recipient{background:linear-gradient(180deg,rgba(255,235,239,.9),rgba(255,249,250,.88))}
+.communication-field label{font:12px var(--mono);letter-spacing:.06em;text-transform:uppercase;margin:0;color:var(--ink)}
+.communication-profile-heading{display:grid;gap:6px;margin-bottom:2px}
+.communication-profile-heading p{margin:0;color:var(--ink);font:700 clamp(18px,1.45vw,22px)/1.1 var(--sans);letter-spacing:-.04em}
+.communication-profile-heading span{color:rgba(107,106,101,.88);font-size:13px;line-height:1.45}
+.communication-field p{margin:2px 0 0;color:var(--soft);font-size:13px;line-height:1.5}
+.communication-field textarea{width:100%;min-height:124px;resize:vertical;border:1px solid rgba(24,24,23,.12);border-radius:18px;background:rgba(255,255,255,.64);padding:14px 15px;font:16px/1.58 var(--sans);color:var(--ink);outline:none}
+#communication-context{min-height:100px}
+#communication-message{min-height:154px}
+.communication-field textarea:focus{border-color:rgba(24,24,23,.58);background:rgba(255,255,255,.88)}
+.communication-field textarea::placeholder{color:rgba(107,106,101,.72)}
+.communication-attachments{display:grid;gap:8px;padding-top:0}
+.attachment-actions{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.attachment-actions button{border:0;border-bottom:1px solid currentColor;background:transparent;padding:0 0 4px;font:13px var(--sans);color:var(--ink);cursor:pointer}
+.attachment-actions button:hover{opacity:.55}
+.attachment-actions span,.attachment-prototype-note{color:var(--soft);font-size:12px}
+.attachment-prototype-note{margin:0!important}
+.attachment-list,.attachment-errors{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.attachment-list li{display:flex;align-items:center;gap:10px;flex-wrap:wrap;padding:8px 0;border-top:1px solid var(--line);font-size:13px}
+.attachment-list li span{font-weight:600}
+.attachment-list li small{color:var(--soft);font-size:11px}
+.attachment-list li button{margin-left:auto;border:0;background:transparent;border-bottom:1px solid currentColor;padding:0 0 3px;color:var(--soft);font:12px var(--sans);cursor:pointer}
+.attachment-errors{color:#b23b24;font-size:12px}
+.communication-workspace{display:grid;grid-template-columns:minmax(220px,.29fr) minmax(380px,.42fr) minmax(220px,.29fr);grid-template-areas:"sender message recipient" "sender action recipient" "sender result recipient";gap:14px;grid-column:1/-1;align-items:start}
+.communication-profile-sender{grid-area:sender}
+.communication-profile-recipient{grid-area:recipient}
+.communication-workspace>.communication-field{grid-area:message}
+.communication-profiles{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:1px;background:var(--line);grid-column:1/-1}
+.communication-arrow{display:grid;place-items:center;background:var(--paper);min-width:54px;font:30px var(--mono);color:var(--soft)}
+.communication-profile{display:grid;gap:13px;border-radius:24px}
+.communication-profile label,.communication-style-field,.saved-person-control{display:grid;gap:5px}
+.communication-profile label span,.communication-style-field>span,.saved-person-control>span{font:10px var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--soft)}
+.communication-profile label span small{display:block;margin-top:3px;font:10px var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--soft)}
+.communication-profile select,.saved-person-control input,.saved-person-control select{width:100%;border:1px solid rgba(24,24,23,.13);border-radius:13px;background:rgba(255,255,255,.56);padding:10px 11px;font:14px var(--sans);color:var(--ink);outline:none}
+.communication-profile select:focus,.saved-person-control input:focus,.saved-person-control select:focus{border-color:rgba(24,24,23,.52);background:rgba(255,255,255,.88)}
+.saved-person-control input::placeholder{color:rgba(107,106,101,.72)}
+.saved-person-actions{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-top:4px}
+.saved-person-actions button{border:0;border-bottom:1px solid currentColor;background:transparent;padding:0 0 3px;color:var(--ink);font:12px var(--sans);cursor:pointer}
+.saved-person-actions button:disabled{opacity:.35;cursor:default}
+.saved-person-actions button:not(:disabled):hover{opacity:.55}
+.communication-style-multiselect{position:relative}
+.communication-style-multiselect summary{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;border:1px solid rgba(24,24,23,.13);border-radius:13px;background:rgba(255,255,255,.56);padding:10px 11px;font:14px var(--sans);color:var(--ink);cursor:pointer;list-style:none}
+.communication-style-multiselect summary::-webkit-details-marker{display:none}
+.communication-style-multiselect summary::after{content:'⌄';font:12px var(--mono);color:var(--soft);transition:transform .16s ease}
+.communication-style-multiselect[open] summary::after{transform:rotate(180deg)}
+.communication-style-options{position:absolute;z-index:5;top:calc(100% + 8px);left:0;right:0;display:grid;gap:1px;padding:6px;border:1px solid var(--line);background:var(--paper);box-shadow:0 16px 42px rgba(24,24,23,.12);border-radius:16px}
+.communication-style-options label{display:flex;align-items:center;gap:9px;padding:8px 9px;cursor:pointer}
+.communication-style-options label:hover{background:rgba(24,24,23,.04)}
+.communication-style-options input{width:14px;height:14px;margin:0;accent-color:var(--ink)}
+.communication-style-options input:disabled+span{opacity:.42}
+.communication-style-options label span{font:13px var(--sans);letter-spacing:0;text-transform:none;color:var(--ink)}
+.communication-profile-more{display:grid;gap:9px}
+.communication-profile-more summary,.communication-context-disclosure summary{cursor:pointer;list-style:none;font:12px var(--sans);color:var(--ink);border-bottom:1px solid currentColor;width:max-content;padding-bottom:4px}
+.communication-profile-more summary::-webkit-details-marker,.communication-context-disclosure summary::-webkit-details-marker{display:none}
+.communication-profile-more>div{display:grid;gap:13px;padding-top:8px}
+.communication-context-disclosure{border-top:1px solid rgba(24,24,23,.1);padding-top:8px}
+.communication-context-disclosure .communication-field{margin-top:10px;padding:0;border:0;border-radius:0;box-shadow:none;background:transparent}
+.communication-context-disclosure .communication-field>div{display:grid;gap:4px}
+.communication-context-disclosure .communication-field>div label{display:none}
+.communication-action-row{grid-area:action;display:flex;align-items:center;justify-content:center;gap:12px;flex-wrap:wrap;margin:0;padding:clamp(8px,1vw,12px);background:transparent}
+.communication-primary-action{display:inline-flex;align-items:center;justify-content:center;gap:8px}
+.interpretation-result{display:grid;grid-template-columns:minmax(105px,.18fr) minmax(0,1fr);gap:clamp(20px,4vw,64px);padding:clamp(30px,4.5vw,58px) 0 0}
+.communication-workspace>.interpretation-result{grid-area:result;display:flex;flex-direction:column;gap:12px;padding:clamp(18px,2vw,28px);background:rgba(255,253,248,.9);border:1px solid rgba(24,24,23,.08);border-radius:24px;box-shadow:0 20px 60px rgba(24,24,23,.055)}
+.communication-result-label{margin:0;font:12px var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--soft)}
+.interpretation-analysis{padding-bottom:12px;border-bottom:1px solid var(--line)}
+.interpretation-analysis p:last-child{margin:8px 0 0;color:var(--soft);font-size:14px;line-height:1.65}
+.interpretation-wording{display:grid;gap:12px}
+.interpretation-wording-header{display:flex;align-items:center;justify-content:space-between;gap:16px}
+.interpretation-wording-header button{border:0;border-bottom:1px solid currentColor;background:transparent;padding:0 0 4px;color:var(--ink);font:12px var(--sans);cursor:pointer}
+.interpretation-wording-header button:hover{opacity:.55}
+.interpretation-output{white-space:pre-line;border-top:1px solid var(--ink);padding-top:clamp(18px,2vw,26px);font:clamp(18px,2vw,28px)/1.55 var(--serif);letter-spacing:-.035em}
+.communication-workspace .interpretation-wording .interpretation-output{border-top:1px solid var(--ink)}
+.communication-workspace .interpretation-output{font-size:clamp(17px,1.55vw,22px);line-height:1.58}
+.interpretation-adjustments{grid-column:2;display:flex;flex-wrap:wrap;gap:9px;margin-top:2px}
+.communication-workspace .interpretation-adjustments,.communication-workspace .interpretation-helper,.communication-workspace .interpretation-team-link{grid-column:auto}
+.interpretation-adjustments button{border:1px solid var(--line);background:transparent;padding:9px 12px;font:12px var(--sans);cursor:pointer}
+.interpretation-adjustments button:hover{border-color:var(--ink)}
+.interpretation-helper{grid-column:2;margin:0;color:var(--soft);font-size:12px}
+.interpretation-team-link{grid-column:2;display:flex;align-items:center;gap:18px;flex-wrap:wrap;margin-top:clamp(10px,1.5vw,18px);padding-top:18px;border-top:1px solid var(--line)}
+.interpretation-team-link span{color:var(--soft);font-size:14px}
+.interpretation-team-link a{font-size:13px;border-bottom:1px solid var(--ink);padding-bottom:5px}
+.interpretation-team-link a:hover{opacity:.55}
+.interpretation-empty-state{grid-area:result;display:grid;gap:9px;color:var(--soft);border-radius:24px}
+.interpretation-empty-state p{margin:0;color:var(--ink);font:600 16px/1.25 var(--sans);letter-spacing:-.025em}
+.interpretation-empty-state span{font-size:13px;line-height:1.5}
+.interpretation-empty-state div{display:flex;gap:8px;flex-wrap:wrap;margin-top:3px}
+.interpretation-empty-state button{border:1px solid rgba(24,24,23,.12);border-radius:999px;background:transparent;padding:7px 10px;color:rgba(24,24,23,.68);font:12px var(--sans);cursor:pointer}
+.interpretation-empty-state button:hover{border-color:rgba(24,24,23,.34);color:var(--ink);background:rgba(255,255,255,.48)}
+.interpreter-help-backdrop{position:fixed;inset:0;z-index:20;display:grid;place-items:center;padding:22px;background:rgba(24,24,23,.28)}
+.interpreter-help-dialog{width:min(100%,520px);padding:24px;border:1px solid rgba(24,24,23,.18);background:var(--paper);box-shadow:0 24px 70px rgba(24,24,23,.2)}
+.interpreter-help-dialog-header{display:flex;align-items:start;justify-content:space-between;gap:18px}
+.interpreter-help-dialog h2{margin:0;font-size:clamp(24px,2.4vw,34px);line-height:1.18;letter-spacing:-.055em}
+.interpreter-help-dialog-header button{border:0;background:transparent;padding:0;color:var(--ink);font:28px/1 var(--sans);cursor:pointer}
+.interpreter-help-dialog-header button:hover{opacity:.55}
+.interpreter-help-body{margin-top:18px;color:var(--soft);font-size:15px;line-height:1.75}
+.interpreter-help-body p{margin:0 0 14px}
+.interpreter-help-note{margin-top:22px!important;padding-top:18px;border-top:1px solid var(--line);color:var(--ink)}
+
+.office-home-page[data-lighting-state='late_office'] .communication-interpreter-section,.office-home-page[data-lighting-state='closed'] .communication-interpreter-section{border-color:rgba(255,255,255,.24)}
+.office-home-page[data-lighting-state='late_office'] .communication-interpreter-heading h2 span,.office-home-page[data-lighting-state='closed'] .communication-interpreter-heading h2 span,.office-home-page[data-lighting-state='late_office'] .communication-interpreter-heading div>p,.office-home-page[data-lighting-state='closed'] .communication-interpreter-heading div>p,.office-home-page[data-lighting-state='late_office'] .communication-tool-header p,.office-home-page[data-lighting-state='closed'] .communication-tool-header p,.office-home-page[data-lighting-state='late_office'] .communication-trial-badge,.office-home-page[data-lighting-state='closed'] .communication-trial-badge,.office-home-page[data-lighting-state='late_office'] .communication-field p,.office-home-page[data-lighting-state='closed'] .communication-field p,.office-home-page[data-lighting-state='late_office'] .communication-profile label span,.office-home-page[data-lighting-state='closed'] .communication-profile label span,.office-home-page[data-lighting-state='late_office'] .communication-style-field>span,.office-home-page[data-lighting-state='closed'] .communication-style-field>span,.office-home-page[data-lighting-state='late_office'] .communication-result-label,.office-home-page[data-lighting-state='closed'] .communication-result-label,.office-home-page[data-lighting-state='late_office'] .interpretation-helper,.office-home-page[data-lighting-state='closed'] .interpretation-helper,.office-home-page[data-lighting-state='late_office'] .interpretation-team-link span,.office-home-page[data-lighting-state='closed'] .interpretation-team-link span{color:rgba(242,240,233,.72)}
+.office-home-page[data-lighting-state='late_office'] .communication-demo,.office-home-page[data-lighting-state='closed'] .communication-demo,.office-home-page[data-lighting-state='late_office'] .communication-profiles,.office-home-page[data-lighting-state='closed'] .communication-profiles,.office-home-page[data-lighting-state='late_office'] .communication-workspace,.office-home-page[data-lighting-state='closed'] .communication-workspace{background:rgba(255,255,255,.2);border-color:rgba(255,255,255,.2)}
+.office-home-page[data-lighting-state='late_office'] .communication-field,.office-home-page[data-lighting-state='closed'] .communication-field,.office-home-page[data-lighting-state='late_office'] .communication-profile,.office-home-page[data-lighting-state='closed'] .communication-profile,.office-home-page[data-lighting-state='late_office'] .communication-arrow,.office-home-page[data-lighting-state='closed'] .communication-arrow,.office-home-page[data-lighting-state='late_office'] .communication-action-row,.office-home-page[data-lighting-state='closed'] .communication-action-row,.office-home-page[data-lighting-state='late_office'] .communication-workspace>.interpretation-result,.office-home-page[data-lighting-state='closed'] .communication-workspace>.interpretation-result{background:rgba(247,246,242,.08)}
+.office-home-page[data-lighting-state='late_office'] .communication-field textarea,.office-home-page[data-lighting-state='closed'] .communication-field textarea,.office-home-page[data-lighting-state='late_office'] .communication-profile select,.office-home-page[data-lighting-state='closed'] .communication-profile select,.office-home-page[data-lighting-state='late_office'] .saved-person-control input,.office-home-page[data-lighting-state='closed'] .saved-person-control input,.office-home-page[data-lighting-state='late_office'] .communication-style-multiselect summary,.office-home-page[data-lighting-state='closed'] .communication-style-multiselect summary{color:#f2f0e9;border-color:rgba(255,255,255,.56)}
+.office-home-page[data-lighting-state='late_office'] .communication-field textarea::placeholder,.office-home-page[data-lighting-state='closed'] .communication-field textarea::placeholder,.office-home-page[data-lighting-state='late_office'] .saved-person-control input::placeholder,.office-home-page[data-lighting-state='closed'] .saved-person-control input::placeholder{color:rgba(242,240,233,.45)}
+.office-home-page[data-lighting-state='late_office'] .interpretation-output,.office-home-page[data-lighting-state='closed'] .interpretation-output,.office-home-page[data-lighting-state='late_office'] .interpretation-analysis,.office-home-page[data-lighting-state='closed'] .interpretation-analysis,.office-home-page[data-lighting-state='late_office'] .interpretation-team-link,.office-home-page[data-lighting-state='closed'] .interpretation-team-link{border-color:rgba(255,255,255,.38)}
+.office-home-page[data-lighting-state='late_office'] .interpretation-adjustments button,.office-home-page[data-lighting-state='closed'] .interpretation-adjustments button{color:#f2f0e9;border-color:rgba(255,255,255,.28)}
+.office-home-page[data-lighting-state='late_office'] .interpretation-analysis p:last-child,.office-home-page[data-lighting-state='closed'] .interpretation-analysis p:last-child{color:rgba(242,240,233,.72)}
+.office-home-page[data-lighting-state='late_office'] .interpretation-wording-header button,.office-home-page[data-lighting-state='closed'] .interpretation-wording-header button{color:#f2f0e9}
+.office-home-page[data-lighting-state='late_office'] .interpretation-team-link a,.office-home-page[data-lighting-state='closed'] .interpretation-team-link a{border-color:#f2f0e9}
+.office-home-page[data-lighting-state='late_office'] .attachment-actions button,.office-home-page[data-lighting-state='closed'] .attachment-actions button,.office-home-page[data-lighting-state='late_office'] .attachment-list li button,.office-home-page[data-lighting-state='closed'] .attachment-list li button,.office-home-page[data-lighting-state='late_office'] .saved-person-actions button,.office-home-page[data-lighting-state='closed'] .saved-person-actions button{color:#f2f0e9}
+.office-home-page[data-lighting-state='late_office'] .attachment-actions span,.office-home-page[data-lighting-state='closed'] .attachment-actions span,.office-home-page[data-lighting-state='late_office'] .attachment-list li small,.office-home-page[data-lighting-state='closed'] .attachment-list li small,.office-home-page[data-lighting-state='late_office'] .attachment-prototype-note,.office-home-page[data-lighting-state='closed'] .attachment-prototype-note{color:rgba(242,240,233,.66)}
+.office-home-page[data-lighting-state='late_office'] .attachment-list li,.office-home-page[data-lighting-state='closed'] .attachment-list li{border-color:rgba(255,255,255,.22)}
+
+@media(max-width:900px){
+  .communication-tool-header{grid-template-columns:minmax(0,1fr) minmax(230px,.72fr);gap:28px}
+  .communication-tool-header button{grid-column:1/-1;justify-self:start}
+  .communication-hero-note{padding-left:24px}
+  .communication-interpreter-heading,.interpretation-result{grid-template-columns:1fr}
+  .communication-demo{grid-template-columns:1fr}
+  .communication-workspace{grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-areas:"sender recipient" "message message" "action action" "result result"}
+  .communication-profile{min-width:0;padding:18px;gap:12px}
+  .communication-profile label,.communication-style-field,.saved-person-control{gap:4px}
+  .communication-profile label span,.communication-style-field>span,.saved-person-control>span{font-size:9px;line-height:1.3;word-break:keep-all}
+  .communication-profile select,.saved-person-control input,.saved-person-control select,.communication-style-multiselect summary{padding:9px 10px;font-size:13px;line-height:1.3}
+  .communication-style-options{position:absolute;left:0;right:0}
+  .communication-style-options label{padding:8px 7px}
+  .communication-style-options label span{font-size:12px;line-height:1.35}
+  .communication-profiles{grid-template-columns:1fr}
+  .communication-arrow{min-height:46px;transform:rotate(90deg)}
+  .interpretation-adjustments,.interpretation-helper,.interpretation-team-link{grid-column:1}
+}
+
+@media(max-width:720px){
+  .talk-page{padding:38px 6vw 72px}
+  .communication-interpreter-section{padding-top:52px;margin-top:42px}
+  .talk-page .communication-interpreter-section{padding-top:0;margin-top:0}
+  .communication-tool-header{grid-template-columns:1fr;margin-bottom:18px;padding:20px 0 18px;gap:16px}
+  .communication-tool-header::after{right:-18%;top:0;width:260px;height:210px;opacity:.58}
+  .communication-tool-header h1{font-size:clamp(54px,17vw,82px)}
+  .communication-tool-header p{font-size:15px;line-height:1.48;margin-top:10px}
+  .communication-hero-note{padding-left:0;border-left:0;max-width:420px}
+  .communication-hero-note p{font-size:14px;line-height:1.55}
+  .communication-tool-header button{min-height:32px;padding:0 11px;font-size:11px}
+  .communication-quick-start{align-items:flex-start;gap:10px;margin-bottom:18px}
+  .communication-quick-start p{width:100%}
+  .communication-quick-start div{flex-wrap:nowrap;overflow-x:auto;padding-bottom:4px;margin-inline:-2px}
+  .communication-quick-start button{white-space:nowrap}
+  .communication-interpreter-heading{gap:16px;margin-bottom:28px}
+  .communication-interpreter-heading h2{font-size:clamp(34px,10vw,48px);line-height:1.05}
+  .communication-interpreter-heading h2 span{margin-bottom:12px}
+  .communication-workspace{grid-template-columns:1fr;grid-template-areas:"sender" "recipient" "message" "action" "result";gap:12px}
+  .communication-field{padding:18px}
+  .communication-profile{padding:16px}
+  .communication-profile-heading p{font-size:19px}
+  .communication-field textarea{font-size:15px;min-height:128px}
+  #communication-message{min-height:150px}
+  .communication-action-row{align-items:flex-start;justify-content:flex-start;padding:4px 0}
+  .communication-primary-action{flex:1 1 220px}
+  .communication-workspace>.interpretation-result{padding:18px}
+  .interpretation-result{gap:14px;padding-top:36px}
+  .interpretation-output{font-size:21px;line-height:1.55}
+  .interpreter-help-dialog{padding:20px}
+  .interpreter-help-body{font-size:14px;line-height:1.68}
+}
+
+@media(max-width:359px){
+  .communication-workspace{grid-template-columns:1fr;grid-template-areas:"sender" "recipient" "message" "action" "result"}
+  .communication-profile{padding:16px}
+}

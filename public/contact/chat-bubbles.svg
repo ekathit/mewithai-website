@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="260" height="200" viewBox="0 0 260 200" fill="none">
+<defs><linearGradient id="cyan" x1="30" y1="88" x2="145" y2="174" gradientUnits="userSpaceOnUse"><stop stop-color="#35f4ff"/><stop offset="1" stop-color="#3e88ff"/></linearGradient><linearGradient id="violet" x1="115" y1="36" x2="218" y2="128" gradientUnits="userSpaceOnUse"><stop stop-color="#35eaff"/><stop offset=".55" stop-color="#7f7bff"/><stop offset="1" stop-color="#dc92ff"/></linearGradient><linearGradient id="fill" x1="40" y1="80" x2="170" y2="172" gradientUnits="userSpaceOnUse"><stop stop-color="#08779b" stop-opacity=".7"/><stop offset="1" stop-color="#082654" stop-opacity=".8"/></linearGradient><filter id="g" x="-35%" y="-35%" width="170%" height="170%"><feGaussianBlur stdDeviation="6"/></filter></defs>
+<ellipse cx="141" cy="176" rx="97" ry="13" stroke="url(#violet)" opacity=".35"/>
+<path d="M115 37h88q17 0 17 17v53q0 17-17 17h-7l1 22-27-22h-55q-17 0-17-17V54q0-17 17-17Z" stroke="#946aff" stroke-width="5" filter="url(#g)"/>
+<path d="M115 37h88q17 0 17 17v53q0 17-17 17h-7l1 22-27-22h-55q-17 0-17-17V54q0-17 17-17Z" fill="#133563" fill-opacity=".8" stroke="url(#violet)" stroke-width="2.5"/>
+<g fill="#a6c8ff"><circle cx="133" cy="78" r="5"/><circle cx="159" cy="78" r="5"/><circle cx="185" cy="78" r="5"/></g>
+<path d="M51 86h89q17 0 17 17v45q0 17-17 17H87l-28 21 3-21H51q-17 0-17-17v-45q0-17 17-17Z" stroke="#24d7ff" stroke-width="5" filter="url(#g)"/>
+<path d="M51 86h89q17 0 17 17v45q0 17-17 17H87l-28 21 3-21H51q-17 0-17-17v-45q0-17 17-17Z" fill="url(#fill)" stroke="url(#cyan)" stroke-width="2.5"/>
+<g fill="#76f4ff"><circle cx="67" cy="124" r="5"/><circle cx="95" cy="124" r="5"/><circle cx="123" cy="124" r="5"/></g>
+</svg>

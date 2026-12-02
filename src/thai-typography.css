@@ -1,0 +1,19 @@
+/* Natural Thai spacing for headings in the current public website. */
+html[lang='th'] :is(
+  .pf-title-thai,
+  .pf-video-project h3,
+  .ts-intro h1,
+  .ts-name-thai,
+  .ct-hero h1,
+  .ct-option h2,
+  .ct-view-heading h1,
+  #bk-about-title,
+  #bk-sample-title
+) { letter-spacing:normal; }
+
+/* Preserve the Latin subtitle/name beside these Thai labels. */
+.pf-title-thai, .ts-name-thai { font-weight:inherit; }
+.ts-name-row h2 > span[lang='th'] { letter-spacing:normal; }
+
+/* Override the existing important tracking on Solutions carousel headings. */
+html[lang='th'] .mwa-solutions :is(.sol-overview-copy h2, .sol-detail-title h2) { letter-spacing:normal !important; }

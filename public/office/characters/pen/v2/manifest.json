@@ -1,0 +1,280 @@
+{
+  "version": 2,
+  "id": "pen",
+  "status": "milestone-1c1-walk-down-prototype",
+  "canvas": {
+    "width": 256,
+    "height": 256
+  },
+  "groundAnchor": {
+    "x": 128,
+    "y": 240
+  },
+  "worldUnitsPerPixel": 0.05,
+  "collisionBox": {
+    "x": -20,
+    "y": -7,
+    "width": 40,
+    "height": 14
+  },
+  "notes": "Walk down uses A, approved canonical front, B, approved canonical front. Other directions slide using canonical idle art. One world scale and groundAnchor for every pose. Walk sheet uses one shared import scale. No legacy artwork. Prototype pending identity and motion review.",
+  "frames": {
+    "front": {
+      "src": "/office/characters/pen/v2/canonical/front.png",
+      "sourceSize": {
+        "width": 256,
+        "height": 256
+      },
+      "sourceGroundAnchor": {
+        "x": 128,
+        "y": 240
+      },
+      "alphaBounds": {
+        "x": 79,
+        "y": 51,
+        "width": 99,
+        "height": 190
+      },
+      "bodyBounds": {
+        "x": 80,
+        "y": 52,
+        "width": 97,
+        "height": 188
+      },
+      "artworkStatus": "CANONICAL IDLE / HUMAN REVIEW",
+      "sourceSheetCrop": [
+        20,
+        210,
+        390,
+        890
+      ],
+      "importScale": 0.29606299212598425
+    },
+    "back": {
+      "src": "/office/characters/pen/v2/canonical/back.png",
+      "sourceSize": {
+        "width": 256,
+        "height": 256
+      },
+      "sourceGroundAnchor": {
+        "x": 128,
+        "y": 240
+      },
+      "alphaBounds": {
+        "x": 83,
+        "y": 51,
+        "width": 93,
+        "height": 190
+      },
+      "bodyBounds": {
+        "x": 84,
+        "y": 52,
+        "width": 91,
+        "height": 188
+      },
+      "artworkStatus": "CANONICAL IDLE / HUMAN REVIEW",
+      "sourceSheetCrop": [
+        790,
+        210,
+        1145,
+        890
+      ],
+      "importScale": 0.2984126984126984
+    },
+    "left": {
+      "src": "/office/characters/pen/v2/canonical/left.png",
+      "sourceSize": {
+        "width": 256,
+        "height": 256
+      },
+      "sourceGroundAnchor": {
+        "x": 128,
+        "y": 240
+      },
+      "alphaBounds": {
+        "x": 84,
+        "y": 51,
+        "width": 97,
+        "height": 190
+      },
+      "bodyBounds": {
+        "x": 85,
+        "y": 52,
+        "width": 94,
+        "height": 188
+      },
+      "artworkStatus": "CANONICAL IDLE / HUMAN REVIEW",
+      "sourceSheetCrop": [
+        1150,
+        210,
+        1520,
+        890
+      ],
+      "importScale": 0.2974683544303797
+    },
+    "right": {
+      "src": "/office/characters/pen/v2/canonical/right.png",
+      "sourceSize": {
+        "width": 256,
+        "height": 256
+      },
+      "sourceGroundAnchor": {
+        "x": 128,
+        "y": 240
+      },
+      "alphaBounds": {
+        "x": 77,
+        "y": 51,
+        "width": 94,
+        "height": 190
+      },
+      "bodyBounds": {
+        "x": 78,
+        "y": 52,
+        "width": 92,
+        "height": 188
+      },
+      "artworkStatus": "CANONICAL IDLE / HUMAN REVIEW",
+      "sourceSheetCrop": [
+        400,
+        210,
+        770,
+        890
+      ],
+      "importScale": 0.29606299212598425
+    },
+    "walk-down-a": {
+      "src": "/office/characters/pen/v2/walk-down/walk-down-a.png",
+      "sourceSize": {
+        "width": 256,
+        "height": 256
+      },
+      "sourceGroundAnchor": {
+        "x": 128,
+        "y": 240
+      },
+      "alphaBounds": {
+        "x": 79,
+        "y": 45,
+        "width": 98,
+        "height": 196
+      },
+      "bodyBounds": {
+        "x": 80,
+        "y": 46,
+        "width": 96,
+        "height": 194
+      },
+      "artworkStatus": "WALK DOWN PROTOTYPE / HUMAN REVIEW"
+    },
+    "walk-down-b": {
+      "src": "/office/characters/pen/v2/walk-down/walk-down-b.png",
+      "sourceSize": {
+        "width": 256,
+        "height": 256
+      },
+      "sourceGroundAnchor": {
+        "x": 128,
+        "y": 240
+      },
+      "alphaBounds": {
+        "x": 78,
+        "y": 45,
+        "width": 100,
+        "height": 196
+      },
+      "bodyBounds": {
+        "x": 79,
+        "y": 46,
+        "width": 98,
+        "height": 194
+      },
+      "artworkStatus": "WALK DOWN PROTOTYPE / HUMAN REVIEW"
+    }
+  },
+  "poses": {
+    "idle": {
+      "down": {
+        "frames": [
+          "front"
+        ],
+        "durationMs": 1000,
+        "loop": true
+      },
+      "up": {
+        "frames": [
+          "back"
+        ],
+        "durationMs": 1000,
+        "loop": true
+      },
+      "left": {
+        "frames": [
+          "left"
+        ],
+        "durationMs": 1000,
+        "loop": true
+      },
+      "right": {
+        "frames": [
+          "right"
+        ],
+        "durationMs": 1000,
+        "loop": true
+      }
+    },
+    "walk": {
+      "down": {
+        "frames": [
+          "walk-down-a",
+          "front",
+          "walk-down-b",
+          "front"
+        ],
+        "durationMs": 180,
+        "loop": true,
+        "placeholder": false,
+        "status": "WALK DOWN PROTOTYPE / HUMAN REVIEW"
+      },
+      "up": {
+        "frames": [
+          "back"
+        ],
+        "durationMs": 1000,
+        "loop": true,
+        "placeholder": true,
+        "status": "WALK PLACEHOLDER — CANONICAL IDLE ART"
+      },
+      "left": {
+        "frames": [
+          "left"
+        ],
+        "durationMs": 1000,
+        "loop": true,
+        "placeholder": true,
+        "status": "WALK PLACEHOLDER — CANONICAL IDLE ART"
+      },
+      "right": {
+        "frames": [
+          "right"
+        ],
+        "durationMs": 1000,
+        "loop": true,
+        "placeholder": true,
+        "status": "WALK PLACEHOLDER — CANONICAL IDLE ART"
+      }
+    }
+  },
+  "scaleCalibration": {
+    "candidates": [
+      0.045,
+      0.05,
+      0.055
+    ],
+    "approved": false
+  },
+  "canonicalSource": {
+    "file": "ChatGPT Image 27 ก.ย. 2569 13_35_47.png",
+    "sha256": "bd5b1ccc517302779bba6b28dd01c1a1a210ca2af51fb1ce4a1f3d1fa3f53157"
+  }
+}

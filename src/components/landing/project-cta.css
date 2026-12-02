@@ -1,0 +1,23 @@
+.mwa-home .mwa-home-closing { max-width:1600px; margin:auto; padding:44px var(--mwa-pad); display:grid; grid-template-columns:minmax(0,1fr) auto; align-items:center; gap:50px; border-top:1px solid #59c7e636; background:#07162a; }
+.mwa-home .mwa-home-closing h2 { font-size:clamp(26px,2.25vw,34px); line-height:1.4; letter-spacing:-.025em; margin-top:8px; text-wrap:balance; }
+.mwa-home .mwa-home-closing .mwa-eyebrow { font-size:12px; line-height:1.5; color:#58e6ff; font-weight:600; letter-spacing:.035em; }
+.mwa-home .mwa-home-closing>div>p:not(.mwa-eyebrow) { max-width:700px; font-size:15px; line-height:1.85; color:#c4d5e8; margin-top:15px; }
+.mwa-home .mwa-home-closing-actions { display:flex; flex-direction:column; align-items:center; gap:10px; }
+.mwa-home .mwa-home-closing .mwa-contact { white-space:nowrap; font-size:15px; padding:11px 22px; gap:20px; min-height:50px; }
+@media(max-width:900px) {
+ .mwa-home .mwa-home-closing { grid-template-columns:minmax(0,1fr); gap:24px; padding-block:34px; }
+ .mwa-home .mwa-home-closing-actions { align-items:flex-start; gap:9px; }
+}
+@media(max-width:560px) {
+ .mwa-home .mwa-home-closing { gap:23px; padding-block:30px; }
+ .mwa-home .mwa-home-closing h2 { font-size:28px; }
+ .mwa-home .mwa-home-closing>div>p:not(.mwa-eyebrow) { font-size:14px; }
+ .mwa-home .mwa-home-closing .mwa-contact { font-size:14px; padding:12px 17px; gap:15px; min-height:48px; white-space:normal; }
+}
+
+/* Match the space before the shared invitation on Home and Portfolio. */
+.mwa-home .mwa-secondary-offerings,.mwa-portfolio .pf-showcase { padding-bottom:44px; }
+.mwa-home.mwa-portfolio .pf-publications { padding-bottom:0; }
+@media(max-width:560px) { .mwa-home .mwa-secondary-offerings,.mwa-portfolio .pf-showcase { padding-bottom:30px; } }
+
+.mwa-home:lang(th) .mwa-home-closing h2 { letter-spacing:normal; }

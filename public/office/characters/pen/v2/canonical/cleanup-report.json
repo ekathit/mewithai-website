@@ -1,0 +1,180 @@
+{
+  "sourceName": "ChatGPT Image 27 \u0e01.\u0e22. 2569 13_35_47.png",
+  "sourceSha256": "bd5b1ccc517302779bba6b28dd01c1a1a210ca2af51fb1ce4a1f3d1fa3f53157",
+  "method": "Crop; preserve original RGBA within 4px of alpha>=128 silhouette; remove only exterior alpha<=16 residue; isotropic nearest-neighbor reduction; no drawing, mirroring, recoloring or alpha hardening.",
+  "bodyHeight": 188,
+  "canvas": [
+    256,
+    256
+  ],
+  "groundAnchor": [
+    128,
+    240
+  ],
+  "views": {
+    "front": {
+      "sourceCrop": [
+        20,
+        210,
+        390,
+        890
+      ],
+      "sourceBodyBounds": {
+        "x": 26,
+        "y": 23,
+        "width": 329,
+        "height": 635
+      },
+      "sourceGroundAnchor": {
+        "x": 209.5,
+        "y": 868
+      },
+      "importScale": 0.29606299212598425,
+      "removedExteriorAlphaMax": 7,
+      "sourceSize": {
+        "width": 256,
+        "height": 256
+      },
+      "groundAnchor": {
+        "x": 128,
+        "y": 240
+      },
+      "alphaBounds": {
+        "x": 79,
+        "y": 51,
+        "width": 99,
+        "height": 190
+      },
+      "bodyBounds": {
+        "x": 80,
+        "y": 52,
+        "width": 97,
+        "height": 188
+      },
+      "sha256": "04afa0407797138493c0187fea5e7cf2c14a624950802dfcf24cdd0169ca48a0"
+    },
+    "right": {
+      "sourceCrop": [
+        400,
+        210,
+        770,
+        890
+      ],
+      "sourceBodyBounds": {
+        "x": 36,
+        "y": 23,
+        "width": 311,
+        "height": 635
+      },
+      "sourceGroundAnchor": {
+        "x": 605.0,
+        "y": 868
+      },
+      "importScale": 0.29606299212598425,
+      "removedExteriorAlphaMax": 7,
+      "sourceSize": {
+        "width": 256,
+        "height": 256
+      },
+      "groundAnchor": {
+        "x": 128,
+        "y": 240
+      },
+      "alphaBounds": {
+        "x": 77,
+        "y": 51,
+        "width": 94,
+        "height": 190
+      },
+      "bodyBounds": {
+        "x": 78,
+        "y": 52,
+        "width": 92,
+        "height": 188
+      },
+      "sha256": "c79e5aae4c402ed39a51826c4abd8bc35275b700f0684d1737efc5ff71495992"
+    },
+    "back": {
+      "sourceCrop": [
+        790,
+        210,
+        1145,
+        890
+      ],
+      "sourceBodyBounds": {
+        "x": 23,
+        "y": 28,
+        "width": 303,
+        "height": 630
+      },
+      "sourceGroundAnchor": {
+        "x": 959.5,
+        "y": 868
+      },
+      "importScale": 0.2984126984126984,
+      "removedExteriorAlphaMax": 12,
+      "sourceSize": {
+        "width": 256,
+        "height": 256
+      },
+      "groundAnchor": {
+        "x": 128,
+        "y": 240
+      },
+      "alphaBounds": {
+        "x": 83,
+        "y": 51,
+        "width": 93,
+        "height": 190
+      },
+      "bodyBounds": {
+        "x": 84,
+        "y": 52,
+        "width": 91,
+        "height": 188
+      },
+      "sha256": "5c7b550351a7c9965a659a7c7ad6c0f96cfe5629101a353875ae20ad41029598"
+    },
+    "left": {
+      "sourceCrop": [
+        1150,
+        210,
+        1520,
+        890
+      ],
+      "sourceBodyBounds": {
+        "x": 16,
+        "y": 26,
+        "width": 318,
+        "height": 632
+      },
+      "sourceGroundAnchor": {
+        "x": 1311.5,
+        "y": 868
+      },
+      "importScale": 0.2974683544303797,
+      "removedExteriorAlphaMax": 7,
+      "sourceSize": {
+        "width": 256,
+        "height": 256
+      },
+      "groundAnchor": {
+        "x": 128,
+        "y": 240
+      },
+      "alphaBounds": {
+        "x": 84,
+        "y": 51,
+        "width": 97,
+        "height": 190
+      },
+      "bodyBounds": {
+        "x": 85,
+        "y": 52,
+        "width": 94,
+        "height": 188
+      },
+      "sha256": "1ae70a78be840496da2bb5e422540954e8f2ecc99bd0e8e6e5183624466b4a87"
+    }
+  }
+}

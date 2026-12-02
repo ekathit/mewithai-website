@@ -1,0 +1,55 @@
+/* Editorial service catalog. All overrides are scoped to these four cards. */
+.mwa-solutions.sol-workspace .sol-editorial-grid { grid-auto-rows:1fr; }
+.mwa-solutions.sol-workspace .sol-service-choice.sol-editorial-card {
+ min-width:0; min-height:300px; padding:22px 21px 23px; border:2px solid #334c5e;
+ border-radius:18px; background:#0d2032; box-shadow:none; isolation:isolate;
+ display:flex; flex-direction:column; align-items:stretch; justify-content:flex-start;
+ color:#f0f6fa; transition:border-color 180ms ease,background-color 180ms ease,transform 180ms ease;
+}
+.mwa-solutions.sol-workspace .sol-service-choice.sol-editorial-card::before { display:none; }
+.mwa-solutions.sol-workspace .sol-service-choice.sol-editorial-card:hover {
+ border-color:#70cbd0; background:#142f40; transform:translateY(-2px); box-shadow:none;
+}
+.mwa-solutions.sol-workspace .sol-editorial-card:focus-visible { outline:2px solid #71e0e5; outline-offset:4px; border-color:#71e0e5; }
+.mwa-solutions.sol-workspace .sol-editorial-category {
+ display:block; font-size:13px; font-weight:750; line-height:16px;
+ letter-spacing:.035em; color:#90e0e5; white-space:normal;
+}
+.mwa-solutions.sol-workspace .sol-editorial-visual {
+ display:flex; align-items:center; justify-content:center; width:100%; height:86px;
+ margin:16px 0 18px; flex-shrink:0; color:#66c6ce; pointer-events:none;
+}
+/* Keep the full supplied artwork inside the existing86px visual slot. */
+.sol-editorial-visual>.sol-editorial-illustration {
+ display:block; width:auto; height:100%; max-width:100%; object-fit:contain;
+ mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent),linear-gradient(0deg,transparent,#000 12%,#000 88%,transparent);
+ mask-composite:intersect;
+}
+.sol-editorial-visual-automation>.sol-editorial-illustration { transform:scale(1.12); transform-origin:center; }
+.mwa-solutions.sol-workspace .sol-editorial-visual-book { justify-content:flex-start; gap:20px; padding-left:15px; }
+.sol-editorial-visual-book>img { display:block; height:86px; width:auto; max-width:35%; object-fit:contain; border-radius:2px; transform:rotate(-4deg); }
+.sol-editorial-book-note { display:grid; gap:3px; min-width:0; }
+.sol-editorial-book-note>span { font-size:16px; font-weight:700; color:#dce7ed; }
+.sol-editorial-book-note>small { font-size:10px; line-height:1.5; color:#a4bbc8; }
+.mwa-solutions.sol-workspace .sol-editorial-card>h3 {
+ font-size:clamp(19px,1.5vw,24px); line-height:1.35; font-weight:650; letter-spacing:0;
+ min-height:2.7em; margin:0 0 8px; color:#f0f6fa; overflow-wrap:break-word;
+}
+.mwa-solutions.sol-workspace .sol-editorial-card>p { font-size:14px; line-height:1.65; color:#bdcfdc; margin:0; max-width:none; }
+@media(min-width:1800px) {
+ .mwa-solutions.sol-workspace .sol-service-choice.sol-editorial-card { padding:25px; }
+}
+@media(min-width:561px) and (max-width:1100px) {
+ .mwa-solutions.sol-workspace .sol-service-choice.sol-editorial-card { min-height:300px; padding:23px; }
+ .mwa-solutions.sol-workspace .sol-editorial-card>h3 { font-size:23px; }
+}
+@media(max-width:560px) {
+ .mwa-solutions.sol-workspace .sol-service-choice.sol-editorial-card { min-height:280px; padding:22px 21px; }
+ .mwa-solutions.sol-workspace .sol-editorial-card>h3 { font-size:22px; min-height:0; }
+ .mwa-solutions.sol-workspace .sol-editorial-card>p { font-size:14px; }
+ .mwa-solutions.sol-workspace .sol-editorial-visual { margin:16px 0 20px; }
+}
+@media(prefers-reduced-motion:reduce) {
+ .mwa-solutions.sol-workspace .sol-service-choice.sol-editorial-card { transition:none; }
+ .mwa-solutions.sol-workspace .sol-service-choice.sol-editorial-card:hover { transform:none; }
+}

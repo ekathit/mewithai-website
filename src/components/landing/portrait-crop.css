@@ -1,0 +1,2 @@
+.mwa-home .mwa-person-portrait { position: relative; width: 100%; aspect-ratio: 3 / 4; overflow: hidden; background: radial-gradient(ellipse at 50% 60%,#75d6e114,transparent 75%); }
+.mwa-home .mwa-person-portrait > img { position: absolute; display: block; width: var(--portrait-scale); max-width: none; height: auto; max-height: none; left: var(--portrait-left); top: var(--portrait-top); object-fit: contain; }

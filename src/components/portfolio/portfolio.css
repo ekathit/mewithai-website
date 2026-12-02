@@ -141,3 +141,21 @@
 .mwa-portfolio .pf-crm-support .pf-private-heading>p:not(.pf-category) { max-width:760px; font-size:15px; line-height:1.85; color:var(--mwa-muted); }
 
 .mwa-portfolio .pf-hero .pf-eyebrow { font-size:var(--mwa-page-label-size); line-height:1.6; }
+
+/* Website actions share the filled circular Insights arrow. */
+.mwa-portfolio .pf-project-link { border-bottom:0; text-decoration:none; gap:14px; }
+.mwa-portfolio .pf-project-link>.mwa-arrow {
+ width:40px; height:40px; padding:7px; box-sizing:border-box; border-radius:50%;
+ background:color-mix(in srgb,var(--mwa-mint) 35%,var(--mwa-surface));
+ color:#f6f8ff; transform:none; transition:background .18s ease;
+}
+.mwa-portfolio .pf-project-link>.mwa-arrow path { stroke-width:3px; transition:transform .18s ease; }
+.mwa-portfolio .pf-project-link:focus-visible { outline:2px solid var(--mwa-mint); outline-offset:4px; border-radius:6px; }
+.mwa-portfolio .pf-project-link:focus-visible>.mwa-arrow { background:color-mix(in srgb,var(--mwa-mint) 45%,var(--mwa-surface)); }
+@media(hover:hover) and (pointer:fine) {
+ .mwa-portfolio .pf-project-link:hover>.mwa-arrow { background:color-mix(in srgb,var(--mwa-mint) 45%,var(--mwa-surface)); transform:none; }
+ .mwa-portfolio .pf-project-link:hover>.mwa-arrow path { transform:translateX(2px); }
+}
+@media(prefers-reduced-motion:reduce) {
+ .mwa-portfolio .pf-project-link>.mwa-arrow,.mwa-portfolio .pf-project-link>.mwa-arrow path { transition:none; transform:none!important; }
+}

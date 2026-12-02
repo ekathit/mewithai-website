@@ -1,5 +1,6 @@
 const both = (th, en) => ({ th, en })
 export const statusLabels = {
+  live: both('เปิดใช้งานแล้ว', 'Live'),
   completed: both('เสร็จสมบูรณ์', 'Completed'),
   development: both('กำลังพัฒนา', 'In Development'),
   prototype: both('แนวคิด / ต้นแบบ', 'Concept / Prototype'),
@@ -84,7 +85,7 @@ export const projects = [
     features: both(['หน้า Home และ Solutions', 'สลับภาษาไทยและอังกฤษ', 'รองรับเดสก์ท็อป แท็บเล็ต และมือถือ'], ['Home and Solutions pages', 'Thai and English switching', 'Desktop, tablet and mobile layouts']),
     image: '/portfolio/mewithai-home-20261201.webp', imageSize: [1440, 900], imageAlt: both('หน้า Home ของ MeWithAI ใน Local Staging', 'MeWithAI Home in local Staging'),
     caption: both('ภาพหน้าจอจริงจาก Local Staging · บันทึก 1 ธ.ค. 2026', 'Actual local Staging screenshot · captured 1 Dec 2026'),
-    status: 'development', scope: both('อยู่ระหว่างพัฒนาและตรวจรับใน Staging ยังไม่ใช่การเปิดตัวระบบ E-Commerce เชิงพาณิชย์', 'Under development and review in Staging; this is not a commercial e-commerce launch.'),
+    status: 'live', scope: both('เว็บไซต์เปิดใช้งานแล้ว พร้อมหน้าบริการ ผลงาน เรื่องเล่า และแบบฟอร์มติดต่อที่บันทึกคำขอเข้าระบบ', 'The website is live, with solutions, portfolio, insights and contact forms that save inquiries.'),
     detailUrl: null, websiteUrl: '/', visibility: 'public', verified: true, displayOrder: 6,
   },
 ]

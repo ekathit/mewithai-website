@@ -33,7 +33,7 @@ function ProjectCopy({ project, language, index, compact = false, nested = false
     <ul className="pf-features">{project.features[language].map(feature => <li key={feature}><span aria-hidden="true">✓</span>{feature}</li>)}</ul>
     <p className="pf-scope">{project.scope[language]}</p>
     {project.detailUrl && <a className="pf-project-link" href={project.detailUrl}>{th ? 'ดูรายละเอียด' : 'View Details'}<Arrow /></a>}
-    {project.websiteUrl && <a className="pf-project-link" href={project.websiteUrl} {...(project.websiteUrl.startsWith('https:') ? { target: '_blank', rel: 'noreferrer' } : {})}>{project.id === 'mewithai' ? (th ? 'ดูหน้า Home ตัวอย่าง' : 'View Home preview') : (th ? 'เยี่ยมชมเว็บไซต์' : 'Visit website')}<Arrow />{project.websiteUrl.startsWith('https:') && <span className="mwa-sr-only">{th ? 'เปิดแท็บใหม่' : 'opens a new tab'}</span>}</a>}
+    {project.websiteUrl && <a className="pf-project-link" href={project.websiteUrl} {...(project.websiteUrl.startsWith('https:') ? { target: '_blank', rel: 'noreferrer' } : {})}>{project.id === 'mewithai' ? (th ? 'ดูเว็บไซต์' : 'View website') : (th ? 'เยี่ยมชมเว็บไซต์' : 'Visit website')}<Arrow />{project.websiteUrl.startsWith('https:') && <span className="mwa-sr-only">{th ? 'เปิดแท็บใหม่' : 'opens a new tab'}</span>}</a>}
   </div>
 }
 

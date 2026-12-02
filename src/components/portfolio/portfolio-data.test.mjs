@@ -1,6 +1,6 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
-import { projects, publishedProjects } from './portfolio-data.mjs'
+import { projects, publishedProjects, statusLabels } from './portfolio-data.mjs'
 test('publication fails closed for unverified, withheld and unknown-status candidates', () => {
   const approved = { ...projects[0], id: 'approved' }
   assert.deepEqual(publishedProjects([approved, { ...approved, id: 'uncertain', status: 'NEEDS_EA_REVIEW' }, { ...approved, id: 'hidden', visibility: 'internal' }, { ...approved, id: 'unverified', verified: false }]).map(p => p.id), ['approved'])
@@ -20,7 +20,8 @@ test('public catalog has unique identities, bilingual content and valid preview 
     }
   }
   assert.equal(catalog.find(p => p.id === 'quickquote').status, 'development')
-  assert.equal(catalog.find(p => p.id === 'mewithai').status, 'development')
+  assert.equal(catalog.find(p => p.id === 'mewithai').status, 'live')
+  assert.deepEqual(statusLabels.live, {th:'เปิดใช้งานแล้ว', en:'Live'})
 })
 test('display ordering does not mutate the source catalog', () => {
   const input = [{ ...projects[0], displayOrder: 8 }, { ...projects[1], displayOrder: 1 }]

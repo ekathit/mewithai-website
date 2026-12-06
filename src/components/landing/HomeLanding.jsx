@@ -5,6 +5,7 @@ import { lazy, Suspense, useEffect, useState } from 'react'
 import { localTheme } from './home-theme.mjs'
 import { homeOfferings, homeServiceCards } from './home-offerings.mjs'
 import { RapeeCharacter } from './RapeeCharacter'
+import { HeroOrbitTrails } from './HeroOrbitTrails'
 import { currentBook as book } from '../../../shared/book-catalog.mjs'
 import { Arrow, SiteHeader } from './SiteHeader'
 import { publishedProjects } from '../portfolio/portfolio-data.mjs'
@@ -43,10 +44,10 @@ export function HomeLanding({ language, setLanguage, mobile = false, initialSect
   <SiteHeader language={language} setLanguage={setLanguage} active={initialSection==='solutions'?'Solutions':'Home'} />
   <main id="mwa-main">
    <section className="mwa-hero" aria-labelledby="mwa-hero-title">
-    <div className="mwa-atmosphere" aria-hidden="true"><img className="mwa-tech-background" src="/landing/digital-globe.webp" srcSet="/landing/digital-globe-small.webp 1086w, /landing/digital-globe.webp 2172w" sizes="100vw" width="2172" height="724" alt="" /><div className="mwa-tech-shade" /></div>
+    <div className="mwa-atmosphere" aria-hidden="true"><img className="mwa-tech-background" src="/landing/digital-globe.webp" srcSet="/landing/digital-globe-small.webp 1086w, /landing/digital-globe.webp 2172w" sizes="100vw" width="2172" height="724" alt="" /><div className="mwa-tech-shade" /><HeroOrbitTrails /></div>
     <div className="mwa-hero-inner">
      <div className="mwa-intro"><p className="mwa-eyebrow">AI × Business × Automation</p>
-      <h1 id="mwa-hero-title">{th ? <>รับพัฒนาเว็บไซต์ ระบบธุรกิจ<br className="mwa-title-break" /> และ <span>AI Automation</span></> : <>Website Development,<br className="mwa-title-break" /> Business Systems & <span>AI Automation</span></>}</h1>
+      <h1 id="mwa-hero-title">{th ? <>รับพัฒนาเว็บไซต์ ระบบธุรกิจ<br className="mwa-title-break" /> และ <span className="mwa-energy-target">AI Automation</span></> : <>Website Development,<br className="mwa-title-break" /> Business Systems & <span className="mwa-energy-target">AI Automation</span></>}</h1>
       <p className="mwa-description">{th ? 'ออกแบบและพัฒนาระบบตามการทำงานจริงของคุณ ตั้งแต่เว็บไซต์ CRM ไปจนถึง AI ที่ช่วยลดงานซ้ำและจัดการเอกสาร' : 'Systems designed around the way you work — from websites and CRM to AI that helps reduce repetitive work and process documents.'}</p>
       <div className="mwa-hero-actions"><a className="mwa-contact" href="/quote">{th ? 'ปรึกษาโปรเจกต์ของคุณ' : 'Discuss Your Project'}<Arrow /></a><a className="mwa-solutions-cta" href={mobile?'#solutions-main':'/solutions'}>{th ? 'ดูบริการทั้งหมด' : 'Explore Our Solutions'}<Arrow /></a></div>
       <ul className="mwa-service-tags" aria-label={th ? 'บริการหลัก' : 'Our services'}>{homeOfferings.map(service => <li key={service.id}><OfferingIcon kind={service.icon} /><span>{service.title[language]}</span></li>)}</ul>

@@ -1,0 +1,60 @@
+/* Background-only paint: no changes to Hero, portrait or copy geometry. */
+.mwa-landing-tech .mwa-atmosphere { z-index:0; }
+.mwa-landing-tech .mwa-hero-inner { z-index:1; }
+.mwa-landing-tech .mwa-hero-orbits {
+ position:absolute;
+ inset:0;
+ width:100%;
+ height:100%;
+ overflow:hidden;
+ pointer-events:none;
+ contain:paint;
+}
+.mwa-hero-orbits .mwa-orbit-geometry {
+ position:absolute; inset:0; width:100%; height:100%; opacity:.72;
+ mask-image:linear-gradient(90deg,transparent,#000 12%,#000 94%,transparent);
+}
+.mwa-hero-orbits .mwa-orbit-comet {
+ position:absolute;
+ left:0;
+ top:0;
+ color:#66e8f7;
+ opacity:0;
+ overflow:hidden;
+ will-change:transform;
+}
+.mwa-hero-orbits .mwa-orbit-comet-2 { color:#b5a2ed; }
+.mwa-hero-orbits .mwa-orbit-comet-3 { color:#73d9f3; }
+.mwa-hero-orbits .mwa-orbit-comet-4 { color:#a99de7; }
+.mwa-hero-orbits .mwa-orbit-guides { color:#6cb8ee; opacity:.085; }
+@media(max-width:560px) {
+ .mwa-hero-orbits .mwa-orbit-geometry { opacity:.6; }
+}
+.mwa-landing-tech .mwa-intro h1>.mwa-energy-target {
+ text-shadow:0 0 calc(9px * var(--mwa-energy-strength,0)) rgb(91 230 248 / calc(.5 * var(--mwa-energy-strength,0)));
+ transition:color 650ms ease-out,text-shadow 650ms ease-out;
+}
+.mwa-landing-tech .mwa-intro h1>.mwa-energy-target[data-energy-contact='true'] { color:#8aeefa; transition-duration:160ms; }
+.mwa-landing-tech .mwa-intro h1>.mwa-energy-target[data-energy='active'] {
+ background-color:#55dff0;
+ background-image:linear-gradient(105deg,transparent 40%,#edffff 48%,transparent 56%);
+ background-size:300% 100%;
+ background-repeat:no-repeat;
+ background-clip:text;
+ -webkit-background-clip:text;
+ -webkit-text-fill-color:transparent;
+ animation:mwa-headline-energy 900ms ease-out both;
+}
+@keyframes mwa-headline-energy {
+ 0% { background-position:100% 0; background-color:#c6faff; text-shadow:0 0 7px #a1f4ff88,0 0 13px #55dff045; }
+ 20% { background-color:#c6faff; text-shadow:0 0 7px #a1f4ff88,0 0 13px #55dff045; }
+ 35% { background-color:#55dff0; }
+ 100% { background-position:0% 0; background-color:#55dff0; text-shadow:0 0 calc(9px * var(--mwa-energy-strength,0)) rgb(91 230 248 / calc(.5 * var(--mwa-energy-strength,0))); }
+}
+@media(prefers-reduced-motion:reduce) {
+ .mwa-landing-tech .mwa-hero-orbits { display:none; }
+ .mwa-landing-tech .mwa-intro h1>.mwa-energy-target { animation:none; text-shadow:none; background:none; -webkit-text-fill-color:currentColor; }
+}
+@media(forced-colors:active) {
+ .mwa-landing-tech .mwa-intro h1>.mwa-energy-target { animation:none; text-shadow:none; background:none; -webkit-text-fill-color:currentColor; }
+}

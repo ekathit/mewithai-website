@@ -1,0 +1,50 @@
+/* Static approved portraits; tilt runs only for an active fine pointer. */
+.mwa-offering-tilt-frame { min-width:0; }
+.mwa-landing-tech .mwa-offering-with-character {
+ --mwa-service-tint:103 145 233;
+ display:grid;
+ grid-template-columns:minmax(0,3fr) minmax(0,2fr);
+ gap:0;
+ min-height:214px;
+ height:100%;
+ padding:0;
+ overflow:hidden;
+ isolation:isolate;
+ transform:perspective(900px) rotateX(0) rotateY(0);
+ transition:transform 240ms ease-out,border-color 200ms,background 200ms;
+ background:radial-gradient(ellipse at 100% 70%,rgb(var(--mwa-service-tint)/.19),transparent 75%),#0a1c30;
+}
+.mwa-landing-tech .mwa-offering-automation { --mwa-service-tint:161 123 224; }
+.mwa-landing-tech .mwa-offering-crm { --mwa-service-tint:64 183 205; }
+.mwa-landing-tech .mwa-offering-website { --mwa-service-tint:93 137 219; }
+.mwa-landing-tech .mwa-offering-with-character:hover,
+.mwa-landing-tech .mwa-offering-with-character:focus-visible {
+ background:radial-gradient(ellipse at 100% 70%,rgb(var(--mwa-service-tint)/.25),transparent 75%),#0b2036;
+}
+.mwa-offering-copy { position:relative; z-index:1; min-width:0; padding:18px 8px 18px 24px; }
+.mwa-landing-tech .mwa-offering-copy h3 { margin:0 0 12px; font-size:20px; line-height:1.5; }
+.mwa-offering-copy>p { margin:0; color:#c1d2e5; font-size:15px; line-height:1.8; }
+.mwa-offering-character { position:relative; min-width:0; align-self:stretch; display:flex; align-items:center; justify-content:center; padding:18px 10px 18px 0; }
+.mwa-offering-character>img { display:block; width:100%; height:auto; max-height:210px; object-fit:contain; object-position:center; }
+.mwa-offering-character>img[data-mirrored=true] { transform:scaleX(-1); }
+.mwa-landing-tech .mwa-offering-with-character[data-tilting=true] {
+ transform:perspective(900px) rotateX(var(--mwa-tilt-x,0deg)) rotateY(var(--mwa-tilt-y,0deg));
+ will-change:transform;
+}
+@media(prefers-reduced-motion:reduce),(hover:none),(pointer:coarse) {
+ .mwa-landing-tech .mwa-offering-with-character { transform:none!important; transition:none; }
+}
+@media(max-width:1100px) {
+ .mwa-offering-copy { padding:18px 6px 18px 20px; }
+ .mwa-landing-tech .mwa-offering-copy h3 { font-size:19px; }
+ .mwa-offering-copy>p { font-size:14px; }
+}
+@media(max-width:650px) {
+ .mwa-landing-tech .mwa-offering-with-character { min-height:214px; }
+ .mwa-offering-copy { padding:18px 10px 18px 22px; }
+ .mwa-landing-tech .mwa-offering-copy h3 { font-size:20px; }
+}
+@media(max-width:360px) {
+ .mwa-offering-copy { padding-inline:18px 6px; }
+ .mwa-landing-tech .mwa-offering-copy h3 { font-size:18px; }
+}

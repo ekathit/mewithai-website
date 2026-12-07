@@ -6,11 +6,13 @@ import { localTheme } from './home-theme.mjs'
 import { homeOfferings, homeServiceCards } from './home-offerings.mjs'
 import { RapeeCharacter } from './RapeeCharacter'
 import { HeroOrbitTrails } from './HeroOrbitTrails'
+import { ServiceOverviewCard } from './ServiceOverviewCard'
 import { currentBook as book } from '../../../shared/book-catalog.mjs'
 import { Arrow, SiteHeader } from './SiteHeader'
 import { publishedProjects } from '../portfolio/portfolio-data.mjs'
 import './home-landing.css'
 import './home-tech.css'
+import './home-service-portraits.css'
 
 const MobileSolutions = lazy(() => import('../solutions/SolutionsPage').then(module => ({default:module.SolutionsPage})))
 
@@ -57,7 +59,7 @@ export function HomeLanding({ language, setLanguage, mobile = false, initialSect
    </section>
    {mobile ? <Suspense fallback={<section id="solutions-main" aria-busy="true">{th?'กำลังโหลดบริการ…':'Loading solutions…'}</section>}><MobileSolutions language={language} embedded /></Suspense> : <>
    <section className="mwa-offerings" id="mwa-solutions" aria-labelledby="mwa-solutions-title"><header><div><p className="mwa-eyebrow">{th ? 'เราทำอะไรได้บ้าง' : 'WHAT WE DO'}</p><h2 id="mwa-solutions-title">{th ? 'บริการและโซลูชันของเรา' : 'Solutions We Provide'}</h2></div><p>{th ? 'บริการและโซลูชันเพื่อยกระดับธุรกิจของคุณ' : 'Practical digital solutions for your business.'}</p></header>
-    <div className="mwa-offering-grid">{homeServiceCards.map(service => <a className={`mwa-offering mwa-offering-${service.id}`} href={service.href} key={service.id} aria-labelledby={`mwa-offering-${service.id}`}><OfferingIcon kind={service.icon} /><h3 id={`mwa-offering-${service.id}`}>{service.title[language]}</h3><p>{service.description[language]}</p></a>)}</div>
+    <div className="mwa-offering-grid">{homeServiceCards.map(service => <ServiceOverviewCard key={service.id} service={service} language={language} />)}</div>
    </section>
    <section className="mwa-home-work" aria-labelledby="mwa-work-title">
     <header className="mwa-home-work-heading"><div><p className="mwa-eyebrow">{th ? 'จากโจทย์ธุรกิจ สู่เว็บไซต์จริง' : 'FROM BUSINESS BRIEF TO LIVE WEBSITE'}</p><h2 id="mwa-work-title">{th ? 'ตัวอย่างงานที่ส่งมอบแล้ว' : 'Selected Delivered Work'}</h2></div><a href="/works">{th ? 'ดูผลงานทั้งหมด' : 'View all projects'}<Arrow /></a></header>

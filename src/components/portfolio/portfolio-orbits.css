@@ -1,0 +1,25 @@
+/* Confined to Portfolio; the character, content and their hit areas remain above it. */
+.pf-orbits { position:absolute; inset:0; overflow:hidden; pointer-events:none; contain:paint; }
+.pf-orbits .mwa-orbit-geometry { position:absolute; inset:0; width:100%; height:100%; opacity:.55; mask-image:linear-gradient(90deg,transparent,#000 10%,#000 92%,transparent); }
+.pf-orbits .mwa-orbit-guides { color:#75c4ee; opacity:.075; }
+.pf-orbits .mwa-orbit-comet { position:absolute; left:0; top:0; opacity:0; overflow:hidden; color:#6eeaf6; will-change:transform; }
+.pf-orbits .pf-comet-2 { color:#b8a6ef; }
+.mwa-portfolio .pf-hero h1>.pf-energy-target {
+ color:var(--pf-purpose-color,#61dce9);
+ text-shadow:0 0 calc(8px * var(--mwa-energy-strength,0)) rgb(98 228 249 / calc(.45 * var(--mwa-energy-strength,0)));
+ transition:color 700ms ease-out,text-shadow 700ms ease-out;
+}
+.mwa-portfolio .pf-energy-target[data-energy-contact='true'] { --pf-purpose-color:#a7f4fc; }
+.mwa-portfolio .pf-energy-target[data-energy='active'] { animation:pf-purpose-energy 850ms ease-out both; }
+@keyframes pf-purpose-energy {
+ 0%,23% { color:#d7fbff; text-shadow:0 0 6px #b6faff88,0 0 12px #69e6f43d; }
+ 100% { color:var(--pf-purpose-color,#61dce9); text-shadow:0 0 calc(8px * var(--mwa-energy-strength,0)) rgb(98 228 249 / calc(.45 * var(--mwa-energy-strength,0))); }
+}
+@media(prefers-reduced-motion:reduce) {
+ .pf-orbits { display:none; }
+ .mwa-portfolio .pf-hero h1>.pf-energy-target { animation:none; transition:none; text-shadow:none; }
+}
+@media(forced-colors:active) {
+ .pf-orbits { display:none; }
+ .mwa-portfolio .pf-hero h1>.pf-energy-target { animation:none; text-shadow:none; }
+}

@@ -25,17 +25,17 @@ export function createContactGate() {
 }
 
 // Each moving SVG paints only its tail-sized tile. Transform playback is composited.
-export function connectHeroEnergy(root,target) {
+export function connectHeroEnergy(root,target,options={}) {
+ const {containerSelector='.mwa-hero',durations=[7200,7200,7200,8600],delays=[0,-1200,-2400,-600],retargetPaths,animationName='mwa-headline-energy',opacity}=options
  const svg=root.querySelector('.mwa-orbit-geometry')
  const paths=[...svg.querySelectorAll('.mwa-orbit-guides path')]
- const durations=[7200,7200,7200,8600],delays=[0,-1200,-2400,-600]
  const tracks=[...root.querySelectorAll('.mwa-orbit-comet')].map((element,index)=>({
   element,path:paths[index],gate:createContactGate(),index,
   segments:[...element.querySelectorAll('path')].map(path=>({path,length:Number(path.dataset.tailLength),width:Number(path.getAttribute('stroke-width'))})),
  }))
  let running=false,disposed=false,frame=0,lastSample=0,geometry,strength=0,touching=false
  const clear=()=>{touching=false;target.dataset.energy='idle';target.dataset.energyContact='false';target.style.removeProperty('--mwa-energy-strength');strength=0}
- const finish=event=>{if(event.animationName==='mwa-headline-energy')target.dataset.energy=touching?'holding':'idle'}
+ const finish=event=>{if(event.animationName===animationName)target.dataset.energy=touching?'holding':'idle'}
  const draw=(track,progress)=>{
   const head=track.motion.at(progress),{anchorX,anchorY}=track.bounds
   for(const segment of track.segments){
@@ -46,8 +46,10 @@ export function connectHeroEnergy(root,target) {
  }
  const measure=()=>{
   if(disposed)return
-  const hero=root.closest('.mwa-hero').getBoundingClientRect()
-  const clientRects=[...target.getClientRects()].filter(r=>r.width && r.height)
+  const hero=root.closest(containerSelector).getBoundingClientRect()
+  const textRange=document.createRange()
+  textRange.selectNodeContents(target)
+  const clientRects=[...(retargetPaths?textRange.getClientRects():target.getClientRects())].filter(r=>r.width && r.height)
   const matrix=svg.getScreenCTM()
   if(!clientRects.length || !matrix || !hero.width || !hero.height)return
   const rects=clientRects.map(r=>({left:r.left-hero.left,top:r.top-hero.top,right:r.right-hero.left,bottom:r.bottom-hero.top}))
@@ -65,8 +67,9 @@ export function connectHeroEnergy(root,target) {
   const r=wordRects.at(-1) || clientRects.at(-1)
   const point=new DOMPoint(r.left+r.width*.5,r.top+r.height*.6).matrixTransform(matrix.inverse())
   const {x,y}=point,remaining=1530-x
-  paths[3].setAttribute('d',`M-90 ${y+210} C${x*.24} ${y-210} ${x*.55} ${y+180} ${x} ${y} C${x+remaining*.3} ${y-220} ${x+remaining*.7} ${y+240} 1530 ${Math.min(600,y+100)}`)
-  const alpha=hero.width<=560?.6:.72,strokeScale=Math.sqrt(Math.abs(matrix.a*matrix.d-matrix.b*matrix.c))
+  if(retargetPaths)retargetPaths({paths,target,rects:clientRects,matrix,hero})
+  else paths[3].setAttribute('d',`M-90 ${y+210} C${x*.24} ${y-210} ${x*.55} ${y+180} ${x} ${y} C${x+remaining*.3} ${y-220} ${x+remaining*.7} ${y+240} 1530 ${Math.min(600,y+100)}`)
+  const alpha=opacity ?? (hero.width<=560?.6:.72),strokeScale=Math.sqrt(Math.abs(matrix.a*matrix.d-matrix.b*matrix.c))
   for(const track of tracks){
    const currentTime=track.animation?.currentTime ?? 0
    track.animation?.cancel()
@@ -127,7 +130,7 @@ export function connectHeroEnergy(root,target) {
  }
  const start=()=>{if(running && geometry && !frame)frame=requestAnimationFrame(tick)}
  const resize=new ResizeObserver(()=>{if(geometry || running){measure();start()}})
- resize.observe(root.closest('.mwa-hero'));resize.observe(target)
+ resize.observe(root.closest(containerSelector));resize.observe(target)
  const remeasure=()=>{if(geometry || running){measure();start()}}
  window.addEventListener('resize',remeasure)
  target.addEventListener('animationend',finish)

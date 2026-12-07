@@ -6,6 +6,7 @@ import { publishedProjects, statusLabels } from './portfolio-data.mjs'
 import { currentBook as book } from '../../../shared/book-catalog.mjs'
 import './portfolio.css'
 import { ReiCharacter } from './ReiCharacter'
+import { PortfolioOrbitTrails } from './PortfolioOrbitTrails'
 
 function ProjectPreview({ project, language }) {
   const [failed, setFailed] = useState(false)
@@ -72,9 +73,9 @@ export function PortfolioPage({ language, setLanguage }) {
     <a className="mwa-skip" href="#portfolio-main">{th ? 'ข้ามไปยังผลงาน' : 'Skip to projects'}</a>
     <SiteHeader language={language} setLanguage={setLanguage} active="Portfolio" showProjectCTA={false} />
     <main id="portfolio-main">
-      <section className="pf-hero" aria-labelledby="pf-title"><img className="pf-hero-globe" src="/landing/digital-globe.webp" srcSet="/landing/digital-globe-small.webp 1086w, /landing/digital-globe.webp 2172w" sizes="(max-width:700px) 100vw, 68vw" width="2172" height="724" alt="" aria-hidden="true" /><div className="pf-hero-inner">
+      <section className="pf-hero" aria-labelledby="pf-title"><img className="pf-hero-globe" src="/landing/digital-globe.webp" srcSet="/landing/digital-globe-small.webp 1086w, /landing/digital-globe.webp 2172w" sizes="(max-width:700px) 100vw, 68vw" width="2172" height="724" alt="" aria-hidden="true" /><PortfolioOrbitTrails language={language} /><div className="pf-hero-inner">
         <p className="pf-eyebrow">PORTFOLIO <span /></p>
-        <h1 id="pf-title">{th ? <b className="pf-title-thai">ผลงานของเรา</b> : 'Our Work'}<span>{th ? 'Our Work' : 'Built with purpose.'}</span></h1>
+        <h1 id="pf-title">{th ? <b className="pf-title-thai">ผลงานของเรา</b> : 'Our Work'}<span className="pf-energy-target">{th ? 'Our Work' : 'Built with purpose.'}</span></h1>
         <p className="pf-intro">{th ? 'ตัวอย่างโครงการและโซลูชันที่เราพัฒนา เพื่อช่วยให้การทำงานเป็นระบบ ลดงานซ้ำ และเพิ่มประสิทธิภาพในการดำเนินธุรกิจ' : 'Projects and solutions we develop to bring structure to everyday work, reduce repetition and support better business operations.'}</p>
         <nav className="pf-quicklinks" aria-label={th ? 'เลือกหมวดผลงาน' : 'Browse project categories'}>
           <a href="#websites">{th ? 'เว็บไซต์' : 'Websites'}</a>

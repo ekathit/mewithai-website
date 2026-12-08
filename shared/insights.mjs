@@ -103,7 +103,64 @@ export const insights = [{
   projectNote:'QuickQuote is a MeWithAI software development project, currently in development. This story is about how the project began.',
   seo:{description:'The story behind QuickQuote, a MeWithAI software development project that started with the everyday frustration of copying information into quotations.'},
  },
-}]
+},
+{
+  "id": "ai-news-code-driven-illustrations-20261128",
+  "slug": "ai-illustrations-you-can-edit",
+  "category": "updates",
+  "contentType": "ai-news-commentary",
+  "status": "published",
+  "publishedAt": "2026-12-08T20:25:17+07:00",
+  "updatedAt": null,
+  "cover": null,
+  "coverLabel": "AI & Design",
+  "coverLines": [
+    "AI → SVG",
+    "Edit one detail"
+  ],
+  "sourceLinks": [
+    {
+      "title": {
+        "th": "การทดลองสร้างภาพด้วยโค้ดของ Simon Willison",
+        "en": "Simon Willison’s code-driven illustration experiment"
+      },
+      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+      "originalPublishedAt": "2026-11-28"
+    }
+  ],
+  "th": {
+    "title": "ให้ AI วาดภาพเป็นโค้ด แก้งานทีหลังง่ายขึ้น",
+    "summary": "อีกวิธีทำโปสเตอร์ด้วย AI ที่ยังเปิดแก้ข้อความและรูปทรงเป็นจุด ๆ ได้ พร้อมข้อจำกัดจากตัวอย่างจริง",
+    "introduction": "สั่ง AI ทำโปสเตอร์แล้วอยากเปลี่ยนแค่คำเดียว? ลองให้มันสร้างภาพเป็นโค้ดที่แก้ต่อได้ แทนการรับเพียงรูปสำเร็จ",
+    "paragraphs": [],
+    "reportedFacts": [
+      "เมื่อ 28 พฤศจิกายน Simon Willison เผยการทดลองทำโปสเตอร์ด้วย AI เป็นไฟล์ SVG ซึ่งเปิดแก้ข้อความและรูปทรงต่อในโปรแกรมวาดภาพได้",
+      "เขายังต้องสั่งแก้หลายรอบ เช่น ข้อความล้นกรอบ นี่จึงเป็นตัวอย่างการใช้งาน ไม่ใช่หลักฐานว่า AI ออกแบบถูกต้องเสมอ"
+    ],
+    "commentary": [
+      "สำหรับงานสไลด์หรือภาพอธิบาย จุดน่าลองคือแก้เฉพาะส่วนได้โดยไม่ต้องเริ่มใหม่ทั้งภาพ เริ่มจากงานเรียบง่าย แล้วตรวจตัวสะกด ตำแหน่ง และข้อมูลก่อนใช้จริง ส่วนภาพถ่ายสมจริงยังเหมาะกับเครื่องมือสร้างภาพเฉพาะทาง วิธีนี้ไม่ใช่ข้อสรุปว่าเครื่องมือสร้างภาพอื่นควบคุมเลย์เอาต์ไม่ได้ จุดที่ต่างคือเราได้รับไฟล์ที่แก้รายละเอียดต่อได้โดยตรง"
+    ],
+    "seo": {
+      "description": "สรุปการทดลองให้ AI สร้างภาพเป็น SVG ที่แก้ข้อความและรูปทรงต่อได้ พร้อมข้อควรตรวจสอบก่อนใช้จริง"
+    }
+  },
+  "en": {
+    "title": "AI illustrations you can edit afterward",
+    "summary": "An editable poster experiment, with practical limitations.",
+    "introduction": "Need to change one word on an AI poster? Try a code-based image.",
+    "paragraphs": [],
+    "reportedFacts": [
+      "On 28 November, Simon Willison shared an AI-generated SVG poster. Its text and shapes remain editable in drawing software. He still needed several corrections, including overflowing text."
+    ],
+    "commentary": [
+      "For slides and diagrams, consider this approach when individual edits matter. Start simply and check wording, layout and facts. Dedicated image models still suit photorealistic work. This example is not a universal performance benchmark. Other image tools can also offer layout controls; the distinction here is receiving an artifact whose individual elements remain directly editable."
+    ],
+    "seo": {
+      "description": "An editable AI poster experiment and its limitations."
+    }
+  }
+}
+]
 
 export const insightClosing = 'QuickQuote — From a small annoyance to a better workflow.'
 export function publishedInsights(catalog = insights) {

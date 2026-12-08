@@ -176,6 +176,10 @@
     {
       "source": "/insights/why-one-quotation-takes-an-hour",
       "destination": "/insights/why-one-quotation-takes-an-hour/index.html"
+    },
+    {
+      "source": "/insights/ai-illustrations-you-can-edit",
+      "destination": "/insights/ai-illustrations-you-can-edit/index.html"
     }
   ],
   "trailingSlash": false

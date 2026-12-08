@@ -8,7 +8,8 @@ const route = `/insights/${slug}`
 
 test('published content is bilingual and records the actual local posting day without inventing revisions', () => {
  const articles = content.publishedInsights()
- assert.equal(articles.length, 1)
+ assert.equal(articles.filter(article=>article.slug===slug).length, 1)
+ assert.ok(articles.every(article=>article.th?.title && article.en?.title))
  const article = content.findInsight(slug)
  assert.equal(article.category, 'behind-the-build')
  assert.equal(article.th.title, 'ใบเสนอราคา 1 ใบ ทำไมต้องใช้เวลาเป็นชั่วโมง?')

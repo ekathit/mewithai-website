@@ -1,0 +1,65 @@
+/* Standalone Solutions only. Layout, typography and embedded Home remain unchanged. */
+.sol-motion [data-sol-reveal=waiting] { opacity:0; }
+.sol-motion .sol-office img { transition:transform 350ms ease-out; }
+.sol-motion .sol-showcase[data-tilting=true] .sol-office img { transform:translate3d(var(--sol-parallax-x,0),var(--sol-parallax-y,0),0) scale(1.015); }
+.sol-motion .sol-editorial-card { transform:perspective(900px) rotateX(0) rotateY(0); }
+.mwa-solutions.sol-workspace.sol-motion .sol-service-choice.sol-editorial-card[data-tilting=true] {
+ transform:perspective(900px) rotateX(var(--mwa-tilt-x,0deg)) rotateY(var(--mwa-tilt-y,0deg));
+ will-change:transform;
+}
+.sol-motion .sol-editorial-card>.sol-editorial-category,
+.sol-motion .sol-editorial-card>h3,.sol-motion .sol-editorial-card>p { position:relative; z-index:1; }
+.sol-motion .sol-card-spotlight {
+ position:absolute; left:0; top:0; width:180px; height:180px; border-radius:50%; pointer-events:none;
+ background:radial-gradient(circle,#69e1e514,transparent 70%); opacity:0;
+ transform:translate3d(calc(var(--sol-spot-x,0px) - 90px),calc(var(--sol-spot-y,0px) - 90px),0);
+ transition:opacity 220ms;
+}
+.sol-motion .sol-editorial-card[data-tilting=true] .sol-card-spotlight { opacity:1; }
+.sol-motion .sol-editorial-card::after { content:''; position:absolute; inset:0; border:1px solid #77e0e580; border-radius:16px; opacity:0; pointer-events:none; }
+.sol-motion .sol-editorial-card[data-tilting=true]::after,.sol-motion .sol-editorial-card:focus-visible::after { animation:sol-edge-light 950ms ease-out both; }
+@keyframes sol-edge-light { 0%{opacity:0} 40%{opacity:.75} 100%{opacity:.2} }
+
+.sol-motion .sol-editorial-visual { position:relative; }
+.sol-motion .sol-context-fx { position:absolute; inset:0; pointer-events:none; }
+.sol-motion .sol-fx-motion,.sol-motion .sol-editorial-visual-book>img,.sol-motion .sol-editorial-visual-website>.sol-editorial-illustration { animation-play-state:paused!important; }
+.sol-motion[data-sol-running=true][data-mode=explore] .sol-editorial-card[data-in-view=true][data-sol-art-active=true] .sol-fx-motion,
+.sol-motion[data-sol-running=true][data-mode=explore] .sol-editorial-card[data-in-view=true][data-sol-art-active=true] .sol-editorial-visual-book>img,
+.sol-motion[data-sol-running=true][data-mode=explore] .sol-editorial-card[data-in-view=true][data-sol-art-active=true] .sol-editorial-visual-website>.sol-editorial-illustration { animation-play-state:running!important; }
+.sol-motion .sol-cog { position:absolute; width:22px; height:22px; left:50%; top:50%; border-radius:50%; background:#0c3448; animation:sol-gear-turn 24s linear infinite; }
+@keyframes sol-gear-turn { from{transform:translate(-50%,-50%) rotate(0)} to{transform:translate(-50%,-50%) rotate(360deg)} }
+.sol-motion .sol-data-dot { position:absolute; width:3px; height:3px; border-radius:50%; background:#95edf0; animation:sol-data-flow 3.8s linear infinite; }
+.sol-motion .sol-data-dot-a { left:36%; top:48%; }
+.sol-motion .sol-data-dot-b { left:58%; top:48%; animation-delay:-1.9s; }
+@keyframes sol-data-flow { 0%{transform:translateX(0);opacity:0} 20%{opacity:.65} 75%{opacity:.65} 100%{transform:translateX(24px);opacity:0} }
+.sol-motion .sol-browser-echo { position:absolute; width:54px; height:34px; border:1px solid #77cbd44d; border-radius:3px; animation:sol-window-drift 11s ease-in-out infinite; }
+.sol-motion .sol-browser-echo-back { left:48%; top:12px; animation-delay:-4s; }
+.sol-motion .sol-browser-echo-front { left:27%; top:26px; animation-duration:14s; opacity:.5; }
+.sol-motion .sol-editorial-visual-website>.sol-editorial-illustration { animation:sol-window-drift 13s ease-in-out infinite; }
+@keyframes sol-window-drift { 0%,100%{transform:translateY(0)} 50%{transform:translateY(-2px)} }
+.sol-motion .sol-chart-bars { position:absolute; display:flex; align-items:flex-end; gap:2px; left:calc(50% - 12px); top:31px; height:22px; }
+.sol-motion .sol-chart-bars>i { display:block; width:3px; background:#78d9e3; opacity:.65; transform-origin:bottom; animation:sol-chart-read 9s ease-in-out infinite; }
+@keyframes sol-chart-read { 0%,100%{transform:scaleY(.86)} 50%{transform:scaleY(1)} }
+.sol-motion .sol-chart-data { left:35%; top:69%; animation-duration:4.8s; }
+.sol-motion .sol-editorial-visual-book>img { animation:sol-book-depth 12s ease-in-out infinite; }
+@keyframes sol-book-depth { 0%,100%{transform:perspective(500px) rotateY(-5deg) rotateZ(-4deg)} 50%{transform:perspective(500px) rotateY(4deg) rotateZ(-4deg)} }
+
+.sol-motion :is(.sol-intro-actions>a,.sol-cta) { transition:transform 220ms ease-out,border-color 200ms,background-color 200ms; }
+.mwa-solutions.sol-workspace.sol-motion :is(.sol-intro-actions>a,.sol-cta)[data-tilting=true] { transform:translate3d(var(--sol-magnet-x,0),var(--sol-magnet-y,0),0); }
+.sol-motion :is(.sol-intro-actions>a,.sol-cta):hover>.mwa-arrow { animation:sol-arrow-pass 650ms ease-out; }
+@keyframes sol-arrow-pass { 0%,100%{transform:translateX(0)} 45%{transform:translateX(3px)} }
+.sol-motion .mwa-desktop-nav a { position:relative; border-bottom-color:transparent; }
+.sol-motion .mwa-desktop-nav a::after { content:''; position:absolute; height:2px; background:currentColor; bottom:0; left:0; right:0; transform:scaleX(0); transform-origin:left; transition:transform 240ms ease-out; }
+.sol-motion .mwa-desktop-nav a:is(:hover,:focus-visible,[aria-current=page])::after { transform:scaleX(1); }
+
+@media(hover:none),(pointer:coarse) {
+ .sol-motion .sol-editorial-card:hover,.sol-motion .sol-editorial-card[data-tilting=true],.sol-motion :is(.sol-intro-actions>a,.sol-cta):hover { transform:none; }
+ .sol-motion .sol-card-spotlight { display:none; }
+}
+@media(prefers-reduced-motion:reduce) {
+ .sol-motion [data-sol-reveal=waiting] { opacity:1; }
+ .sol-motion .sol-editorial-card,.sol-motion .sol-showcase .sol-office img,.sol-motion :is(.sol-intro-actions>a,.sol-cta) { transform:none!important; }
+ .sol-motion .sol-card-spotlight,.sol-motion .sol-context-fx { display:none; }
+ .sol-motion .sol-editorial-visual-website>.sol-editorial-illustration { transform:none; }
+ .sol-motion .sol-editorial-visual-book>img { transform:rotate(-4deg); }
+}

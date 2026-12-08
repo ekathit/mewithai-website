@@ -57,7 +57,7 @@ export function HomeLanding({ language, setLanguage, mobile = false, initialSect
      <div className="mwa-character-area"><RapeeCharacter language={language} /></div>
     </div>
    </section>
-   {mobile ? <Suspense fallback={<section id="solutions-main" aria-busy="true">{th?'กำลังโหลดบริการ…':'Loading solutions…'}</section>}><MobileSolutions language={language} embedded /></Suspense> : <>
+   {mobile ? <Suspense fallback={<section id="solutions-main" aria-busy="true" style={initialSection==='solutions'?{minHeight:'calc(100svh - 68px)'}:undefined}>{th?'กำลังโหลดบริการ…':'Loading solutions…'}</section>}><MobileSolutions language={language} embedded animated={initialSection==='solutions'} /></Suspense> : <>
    <section className="mwa-offerings" id="mwa-solutions" aria-labelledby="mwa-solutions-title"><header><div><p className="mwa-eyebrow">{th ? 'เราทำอะไรได้บ้าง' : 'WHAT WE DO'}</p><h2 id="mwa-solutions-title">{th ? 'บริการและโซลูชันของเรา' : 'Solutions We Provide'}</h2></div><p>{th ? 'บริการและโซลูชันเพื่อยกระดับธุรกิจของคุณ' : 'Practical digital solutions for your business.'}</p></header>
     <div className="mwa-offering-grid">{homeServiceCards.map(service => <ServiceOverviewCard key={service.id} service={service} language={language} />)}</div>
    </section>

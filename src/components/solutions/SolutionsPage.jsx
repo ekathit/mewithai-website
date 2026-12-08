@@ -10,6 +10,8 @@ import './solutions-tech.css'
 import './solutions-workspace.css'
 import './editorial-cards.css'
 import { ServiceCards } from './ServiceCards'
+import { connectSolutionsMotion } from './solutions-motion.mjs'
+import './solutions-motion.css'
 import { serviceFragment, serviceIndexFromHash } from './service-navigation.mjs'
 
 export function ServiceIcon({ kind }) {
@@ -48,10 +50,13 @@ function Detail({ service, language, active }) {
   </article>
 }
 
-export function SolutionsPage({ language, setLanguage, embedded = false }) {
+export function SolutionsPage({ language, setLanguage, embedded = false, animated = false }) {
   const Main=embedded?'div':'main', Heading=embedded?'h2':'h1'
+  const enhance=!embedded || animated
   const th = language === 'th'
   const interaction = useRef(null)
+  const motionRoot = useRef(null)
+  const motionController = useRef(null)
   const focusRequested = useRef(false)
   const trackElement = useRef(null)
   const gesture = useRef(null)
@@ -175,9 +180,16 @@ export function SolutionsPage({ language, setLanguage, embedded = false }) {
     measure()
     return () => observer.disconnect()
   }, [focus, state.position, language])
+  useLayoutEffect(() => {
+    if(!enhance)return
+    const controller=connectSolutionsMotion(motionRoot.current)
+    motionController.current=controller
+    return ()=>{controller.destroy();motionController.current=null}
+  },[enhance])
+  useLayoutEffect(()=>{motionController.current?.setMode(state.mode)},[state.mode])
   const dismissBackground = event => { if (focus && event.target === event.currentTarget) explore() }
   const track = [services[3], ...services, services[0]]
-  return <div className="mwa-home mwa-solutions sol-workspace" data-theme={theme} data-mode={state.mode} data-selected={services[state.selected].id}>
+  return <div ref={motionRoot} className={`mwa-home mwa-solutions sol-workspace${enhance ? ' sol-motion' : ''}`} data-theme={theme} data-mode={state.mode} data-selected={services[state.selected].id}>
     {!embedded && <a className="mwa-skip" href="#solutions-main">{th ? 'ข้ามไปเนื้อหา' : 'Skip to content'}</a>}
     {!embedded && <SiteHeader language={language} setLanguage={setLanguage} active="Solutions" showProjectCTA={false} />}
     <Main id="solutions-main" className="sol-main" onClick={dismissBackground} onKeyDown={event => { if (event.key === 'Escape' && focus) { explore(); event.stopPropagation() } }}>
@@ -195,7 +207,7 @@ export function SolutionsPage({ language, setLanguage, embedded = false }) {
           </div>
         </section>
         <section ref={interaction} className="sol-interaction" aria-label={th ? 'เลือกโซลูชัน' : 'Choose a solution'}>
-          <div className="sol-overview" hidden={focus}><div className="sol-overview-heading"><p className="sol-kicker">{th ? 'เราทำอะไรได้บ้าง' : 'WHAT WE DO'}</p><h2>{th ? 'ออกแบบให้เข้ากับธุรกิจคุณ' : 'Built around your business.'}</h2><p>{th ? 'เลือกบริการที่ตรงกับเป้าหมาย และเริ่มต้นคุยกับเรา' : 'Choose a service that fits your goals. Let’s talk.'}</p></div><ServiceCards services={services} language={language} onSelect={open} /></div>
+          <div className="sol-overview" hidden={focus}><div className="sol-overview-heading"><p className="sol-kicker">{th ? 'เราทำอะไรได้บ้าง' : 'WHAT WE DO'}</p><h2>{th ? 'ออกแบบให้เข้ากับธุรกิจคุณ' : 'Built around your business.'}</h2><p>{th ? 'เลือกบริการที่ตรงกับเป้าหมาย และเริ่มต้นคุยกับเรา' : 'Choose a service that fits your goals. Let’s talk.'}</p></div><ServiceCards services={services} language={language} onSelect={open} motion={enhance} characters={enhance} /></div>
           <div className="sol-focus" hidden={!focus}><button className="sol-back" onClick={explore}><Arrow direction="left" />{th ? 'กลับไปภาพรวม' : 'Back to overview'}</button><div className="sol-carousel-stage" role="region" aria-roledescription="carousel" aria-label={th?'รายละเอียดบริการ เลื่อนซ้ายขวาเพื่อเปลี่ยนบริการ':'Service details. Move left or right to change service.'} tabIndex={focus?0:-1} onKeyDown={carouselKeys}>
             <button type="button" className="sol-edge-arrow sol-edge-previous" onClick={()=>move(-1)} aria-disabled={state.moving} aria-label={th?'บริการก่อนหน้า':'Previous solution'} aria-controls="solutions-detail-viewport"><svg viewBox="0 0 40 28" aria-hidden="true"><path d="M2 3Q2 1 4 2L20 12Q23 14 20 16L4 26Q2 27 2 25ZM20 3Q20 1 22 2L38 12Q41 14 38 16L22 26Q20 27 20 25Z"/></svg></button>
             <div id="solutions-detail-viewport" className="sol-viewport" style={{height:panelHeight ? `${panelHeight}px` : undefined}} onPointerDown={startGesture} onPointerMove={dragGesture} onPointerUp={endGesture} onPointerCancel={()=>{gesture.current=null}} onDragStart={event=>event.preventDefault()} onClickCapture={event=>{if(suppressClick.current){event.preventDefault();event.stopPropagation();suppressClick.current=false}}}><div ref={trackElement} className={`sol-track ${state.moving ? 'is-moving' : ''}`} style={{transform:`translateX(-${state.position*100}%)`}} onTransitionEnd={event => { if (event.target === event.currentTarget && event.propertyName === 'transform') dispatch({type:'settle'}) }}>{track.map((service,position)=><Detail key={`${position}-${service.id}`} service={service} language={language} active={focus && position===state.position} />)}</div></div>

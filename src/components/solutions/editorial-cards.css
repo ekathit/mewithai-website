@@ -53,3 +53,31 @@
  .mwa-solutions.sol-workspace .sol-service-choice.sol-editorial-card { transition:none; }
  .mwa-solutions.sol-workspace .sol-service-choice.sol-editorial-card:hover { transform:none; }
 }
+
+/* Compact corner composition; retain the existing type and source portraits. */
+.mwa-solutions.sol-workspace.sol-motion .sol-service-choice.sol-editorial-card { min-height:216px; padding:16px 21px; }
+.mwa-solutions.sol-workspace .sol-service-choice.sol-editorial-person-card { background:radial-gradient(ellipse at 100% 65%,#7ca3db16,transparent 80%),#0d2032; }
+.sol-editorial-person-copy { position:relative; z-index:1; min-width:0; }
+.sol-editorial-person-copy>.sol-editorial-category { margin-bottom:14px; }
+.mwa-solutions.sol-workspace .sol-editorial-person-copy>h3 { font-size:clamp(19px,1.5vw,24px); line-height:1.35; font-weight:650; min-height:0; margin:0 0 10px; color:var(--mwa-mint); overflow-wrap:break-word; }
+.sol-editorial-person-copy>p { font-size:14px; line-height:1.65; color:#bdcfdc; margin:0; }
+.sol-editorial-character>.sol-editorial-portrait { display:block; width:100%; height:auto; max-height:160px; object-fit:contain; }
+.sol-editorial-portrait[data-mirrored=true] { transform:scaleX(-1); }
+
+/* Text wraps only around the occupied image corner, rather than a fixed half-card. */
+.mwa-solutions.sol-workspace .sol-service-choice.sol-editorial-corner-card { display:flow-root; container-type:inline-size; }
+.mwa-solutions.sol-workspace .sol-editorial-corner-card>.sol-editorial-character {
+ --sol-portrait-height:min(160px,calc(44cqw * 394 / 360));
+ position:relative; float:right; width:44%; height:100%; min-height:180px;
+ margin:0 0 0 12px; shape-outside:inset(calc(100% - var(--sol-portrait-height)) 0 0 0); shape-margin:8px;
+}
+.sol-editorial-corner-card .sol-editorial-portrait { position:absolute; bottom:0; right:0; max-height:160px; }
+.mwa-solutions.sol-workspace .sol-editorial-corner-card.sol-service-website>.sol-editorial-character { float:left; margin:0 12px 0 0; }
+.mwa-solutions.sol-workspace .sol-editorial-corner-card.sol-service-crm>.sol-editorial-character { height:var(--sol-portrait-height); min-height:0; shape-outside:inset(0); }
+.mwa-solutions.sol-workspace .sol-editorial-corner-card.sol-service-book>.sol-editorial-visual-book { float:left; width:min(37.4%,124.1px); height:auto; aspect-ratio:320 / 453; margin:0 16px 10px 0; padding:0; shape-outside:inset(0); }
+.sol-editorial-corner-card .sol-editorial-visual-book>img { width:100%; height:auto; max-width:100%; }
+.sol-editorial-corner-card .sol-editorial-book-note { clear:none; padding-top:10px; }
+
+/* Share the same baseline and exclusion offset for the lower-corner portraits. */
+.mwa-solutions.sol-workspace .sol-editorial-corner-card:is(.sol-service-automation,.sol-service-website)>.sol-editorial-character { shape-outside:inset(calc(100% - var(--sol-portrait-height) - 10px) 0 10px 0); }
+.sol-editorial-corner-card:is(.sol-service-automation,.sol-service-website) .sol-editorial-portrait { bottom:10px; }

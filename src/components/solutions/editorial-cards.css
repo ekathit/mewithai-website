@@ -79,7 +79,7 @@
 .sol-editorial-corner-card .sol-editorial-book-note { clear:none; padding-top:10px; }
 
 /* Two sibling links keep the sample independently accessible; never nest links. */
-.sol-editorial-corner-card.sol-service-book .sol-editorial-person-copy { position:static; }
+.sol-editorial-corner-card.sol-service-book .sol-editorial-person-copy { position:static; display:flow-root; }
 .sol-editorial-detail-link { color:inherit; text-decoration:none; }
 .sol-editorial-detail-link::after { content:''; position:absolute; inset:0; z-index:1; }
 .sol-editorial-detail-link:focus-visible { outline:none; }

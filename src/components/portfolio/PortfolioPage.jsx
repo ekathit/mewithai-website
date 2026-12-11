@@ -7,6 +7,7 @@ import { currentBook as book } from '../../../shared/book-catalog.mjs'
 import './portfolio.css'
 import { ReiCharacter } from './ReiCharacter'
 import { PortfolioOrbitTrails } from './PortfolioOrbitTrails'
+import { useInitialSection } from '../landing/useInitialSection'
 
 function ProjectPreview({ project, language }) {
   const [failed, setFailed] = useState(false)
@@ -40,6 +41,7 @@ function ProjectCopy({ project, language, index, compact = false, nested = false
 
 export function PortfolioPage({ language, setLanguage }) {
   const th = language === 'th'
+  useInitialSection(window.location.hash === '#mackchain' ? '#mackchain' : '#videos', ['#videos', '#mackchain'].includes(window.location.hash))
   const root = useRef(null)
   const catalog = publishedProjects()
   const websites = ['prothai', 'ioi', 'mewithai'].map(id => catalog.find(project => project.id === id)).filter(Boolean)
@@ -129,9 +131,29 @@ export function PortfolioPage({ language, setLanguage }) {
       </article>)}
         <section className="pf-videos" id="videos" aria-labelledby="pf-videos-title">
           <header className="pf-websites-heading"><p className="pf-category"><span>{String(projectCount + 2).padStart(2, '0')}</span>VIDEO & BRAND STORYTELLING</p><h2 id="pf-videos-title">{th ? 'วิดีโอ' : 'Video'}</h2><p>{th ? 'ผลงานวิดีโอและเรื่องราวของแบรนด์' : 'Video work and brand stories.'}</p></header>
-          <article className="pf-video-project" aria-labelledby="pf-video-title">
-            <div className="pf-project-copy"><p className="pf-eyebrow">COMPANY INTRODUCTION</p><h3 id="pf-video-title">{th ? 'วิดีโอแนะนำบริษัท MeWithAI' : 'MeWithAI company introduction'}</h3><span className="pf-status pf-status-development"><i />{th ? 'กำลังจัดเตรียม' : 'In preparation'}</span><p className="pf-description">{th ? 'วิดีโอแนะนำบริษัท MeWithAI อยู่ระหว่างจัดเตรียม จะเผยแพร่ผลงานฉบับสมบูรณ์ในส่วนนี้' : 'The MeWithAI company introduction video is being prepared. The finished work will be shared here.'}</p></div>
+          <div className="pf-video-grid">
+          <article className="pf-video-project pf-mackchain" id="mackchain" aria-labelledby="pf-video-title">
+            <figure className="pf-mackchain-film">
+              <video controls playsInline preload="none" width="1920" height="1080"
+                poster="https://media.mewithai.store/mackchain/2026-12/poster-20261211.jpg"
+                aria-label={th ? 'วิดีโอแนะนำ Mackchain' : 'Mackchain company film'}
+                aria-describedby="pf-mackchain-caption">
+                <source src="https://media.mewithai.store/mackchain/2026-12/company-film-v4-web.mp4" type="video/mp4" />
+                <a href="https://media.mewithai.store/mackchain/2026-12/company-film-v4-web.mp4">{th ? 'เปิดวิดีโอ Mackchain' : 'Open the Mackchain film'}</a>
+              </video>
+              <figcaption id="pf-mackchain-caption">{th ? '1:56 นาที · เสียงบรรยายภาษาอังกฤษ · คำบรรยายไทยในวิดีโอ' : '1:56 · English narration · Thai subtitles included'}</figcaption>
+            </figure>
+            <div className="pf-project-copy">
+              <h3 id="pf-video-title">Mackchain</h3>
+              <p className="pf-description">{th ? 'วิดีโอแนะนำ Mackchain เทคโนโลยีจากออสเตรเลีย สำหรับอุตสาหกรรมชีวมวลปาล์ม ซีเมนต์ และน้ำตาล' : 'A company film for Mackchain: Australian technologies for palm biomass, cement and sugar.'}</p>
+              <a className="pf-video-download" href="https://media.mewithai.store/mackchain/2026-12/company-presentation-20261211.pptx" target="_blank" rel="noreferrer">
+                <span>{th ? 'ดาวน์โหลด Presentation' : 'Download presentation'}</span><Arrow />
+                <span className="mwa-sr-only">{th ? 'เปิดในแท็บใหม่' : 'opens in a new tab'}</span>
+              </a>
+              <p className="pf-video-file-meta">{th ? 'PowerPoint · 12 หน้า · 10.9 MB' : 'PowerPoint · 12 slides · 10.9 MB'}</p>
+            </div>
           </article>
+          </div>
         </section>
         <section className="pf-publications" id="books" aria-labelledby="pf-books-title">
           <header className="pf-websites-heading"><p className="pf-category"><span>{String(projectCount + 3).padStart(2, '0')}</span>BOOKS & KNOWLEDGE</p><h2 id="pf-books-title">{th ? 'หนังสือและองค์ความรู้' : 'Books & Knowledge'}</h2></header>

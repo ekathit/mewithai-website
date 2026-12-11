@@ -130,7 +130,7 @@ export function PortfolioPage({ language, setLanguage }) {
         <ProjectCopy project={project} language={language} index={privateProjects.length + index + 3} />
       </article>)}
         <section className="pf-videos" id="videos" aria-labelledby="pf-videos-title">
-          <header className="pf-websites-heading"><p className="pf-category"><span>{String(projectCount + 2).padStart(2, '0')}</span>VIDEO & BRAND STORYTELLING</p><h2 id="pf-videos-title">{th ? 'วิดีโอ' : 'Video'}</h2><p>{th ? 'ผลงานวิดีโอและเรื่องราวของแบรนด์' : 'Video work and brand stories.'}</p></header>
+          <header className="pf-websites-heading"><p className="pf-category"><span>{String(projectCount + 2).padStart(2, '0')}</span>VIDEO SAMPLES</p><h2 id="pf-videos-title">{th ? 'วิดีโอ' : 'Video'}</h2><p>{th ? 'ตัวอย่างผลงานวิดีโอ' : 'Sample video work.'}</p></header>
           <div className="pf-video-grid">
           <article className="pf-video-project pf-mackchain" id="mackchain" aria-labelledby="pf-video-title">
             <figure className="pf-mackchain-film">
@@ -146,11 +146,6 @@ export function PortfolioPage({ language, setLanguage }) {
             <div className="pf-project-copy">
               <h3 id="pf-video-title">Mackchain</h3>
               <p className="pf-description">{th ? 'วิดีโอแนะนำ Mackchain เทคโนโลยีจากออสเตรเลีย สำหรับอุตสาหกรรมชีวมวลปาล์ม ซีเมนต์ และน้ำตาล' : 'A company film for Mackchain: Australian technologies for palm biomass, cement and sugar.'}</p>
-              <a className="pf-video-download" href="https://media.mewithai.store/mackchain/2026-12/company-presentation-20261211.pptx" target="_blank" rel="noreferrer">
-                <span>{th ? 'ดาวน์โหลด Presentation' : 'Download presentation'}</span><Arrow />
-                <span className="mwa-sr-only">{th ? 'เปิดในแท็บใหม่' : 'opens in a new tab'}</span>
-              </a>
-              <p className="pf-video-file-meta">{th ? 'PowerPoint · 12 หน้า · 10.9 MB' : 'PowerPoint · 12 slides · 10.9 MB'}</p>
             </div>
           </article>
           </div>

@@ -170,3 +170,14 @@
 .mwa-portfolio .pf-video-project.pf-mackchain .pf-description { margin-top:0!important; font-size:13px; line-height:1.8; }
 @media(max-width:1000px) { .pf-video-grid { grid-template-columns:repeat(2,minmax(0,1fr)); } }
 @media(max-width:600px) { .pf-video-grid { grid-template-columns:minmax(0,1fr); } }
+
+/* QED me: actual series artwork, with no remote player loaded on page view. */
+.mwa-portfolio .pf-video-project.pf-qed { display:block; min-width:0; padding:0; border:0; border-radius:0; background:none; box-shadow:none; scroll-margin-top:100px; }
+.pf-qed-film { margin:0; min-width:0; }
+.pf-qed-stills { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:3px; overflow:hidden; border-radius:8px; }
+.pf-qed-stills img { display:block; width:100%; height:auto; aspect-ratio:9/13; object-fit:cover; }
+.pf-qed-stills:focus-visible { outline:2px solid var(--mwa-mint); outline-offset:5px; }
+.pf-qed-film figcaption { margin-top:8px; color:var(--mwa-muted); font-size:11px; line-height:1.65; }
+.mwa-portfolio .pf-video-project.pf-qed h3 { margin:12px 0 8px; font-size:18px; line-height:1.5; }
+.mwa-portfolio .pf-video-project.pf-qed .pf-description { margin-top:0!important; font-size:13px; line-height:1.8; }
+.mwa-portfolio .pf-video-project.pf-qed .pf-project-link { margin-top:12px; }

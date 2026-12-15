@@ -132,6 +132,21 @@ export function PortfolioPage({ language, setLanguage }) {
         <section className="pf-videos" id="videos" aria-labelledby="pf-videos-title">
           <header className="pf-websites-heading"><p className="pf-category"><span>{String(projectCount + 2).padStart(2, '0')}</span>VIDEO SAMPLES</p><h2 id="pf-videos-title">{th ? 'วิดีโอ' : 'Video'}</h2><p>{th ? 'ตัวอย่างผลงานวิดีโอ' : 'Sample video work.'}</p></header>
           <div className="pf-video-grid">
+          <article className="pf-video-project pf-qed" id="qed-2056" aria-labelledby="pf-qed-title">
+            <figure className="pf-qed-film">
+              <a className="pf-qed-stills" href="https://www.tiktok.com/@qed.me" target="_blank" rel="noopener noreferrer" aria-label={th ? 'ดูซีรีส์ 2056 ของ QED me บน TikTok — เปิดแท็บใหม่' : 'Watch the 2056 series by QED me on TikTok — opens a new tab'}>
+                <img src="/portfolio/qed-2056/natee-chip.jpg" width="360" height="520" loading="lazy" decoding="async" alt={th ? 'นทีกับชิปเอไอในสมอง ภาพสไตล์ Paper Cutout' : 'Natee and his neural AI implant in paper cutout style'} />
+                <img src="/portfolio/qed-2056/piano-hands.jpg" width="360" height="520" loading="lazy" decoding="async" alt={th ? 'นิ้วมือของนทีบนคีย์เปียโน' : "Natee’s hands on the piano keys"} />
+                <img src="/portfolio/qed-2056/natee-rin.jpg" width="360" height="520" loading="lazy" decoding="async" alt={th ? 'นทีกับรินกำลังฟังเพลงที่บ้าน' : 'Natee and Rin listening to music at home'} />
+              </a>
+              <figcaption>{th ? 'ภาพจากซีรีส์ · Paper Cutout · เสียงพากย์ภาษาไทย' : 'Stills from the series · Paper cutout · Thai narration'}</figcaption>
+            </figure>
+            <div className="pf-project-copy">
+              <h3 id="pf-qed-title">2056 — The Last Human Thought</h3>
+              <p className="pf-description">{th ? 'ความคิดสุดท้ายของมนุษย์ — ซีรีส์เรื่องแต่งไซไฟจิตวิทยา 5 ตอน โดย QED me เมื่อชิปเอไอมีคำตอบให้ทุกเรื่อง ความคิดที่เกิดขึ้นในหัว…ยังเป็นของเราอยู่ไหม?' : 'A five-part psychological sci-fi story by QED me. When a neural AI implant has every answer, are the thoughts in our heads still our own?'}</p>
+              <a className="pf-project-link" href="https://www.tiktok.com/@qed.me" target="_blank" rel="noopener noreferrer">{th ? 'ดูซีรีส์บน TikTok · QED me' : 'Watch on TikTok · QED me'}<Arrow /><span className="mwa-sr-only">{th ? 'เปิดแท็บใหม่' : 'opens a new tab'}</span></a>
+            </div>
+          </article>
           <article className="pf-video-project pf-mackchain" id="mackchain" aria-labelledby="pf-video-title">
             <figure className="pf-mackchain-film">
               <video controls playsInline preload="none" width="1920" height="1080"

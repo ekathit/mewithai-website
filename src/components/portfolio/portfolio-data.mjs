@@ -92,8 +92,8 @@ export const projects = [
   {
     id: 'skydiveptt', title: 'SkydivePTT', category: 'macOS / Menu Bar Utility',
     shortDescription: both(
-      'Push-to-Talk สำหรับ Skydive บน macOS กดปุ่ม Option ขวาค้างไว้ รอไอคอนไมค์เป็นสีเขียวแล้วพูด ปล่อยปุ่มเพื่อปิดไมค์โดยไม่ต้องจบเซสชัน Voice',
-      'Push-to-Talk for Skydive on macOS. Hold the right Option key and speak when the mic turns green. Release to mute without ending the Voice session.',
+      'เราสร้าง Push-to-Talk สำหรับ Skydive บน macOS ให้เปิดไมค์เฉพาะตอนพูด โดยมีเป้าหมายเพื่อลดการใช้โทเคนจากการเปิดไมค์ค้างไว้ กด Option ขวาค้างไว้ รอไอคอนไมค์เป็นสีเขียวแล้วพูด ปล่อยปุ่มเพื่อปิดไมค์โดยไม่ต้องจบเซสชัน Voice',
+      'We built Push-to-Talk for Skydive on macOS so you can keep the mic off between turns. Our goal is to reduce unnecessary token use while you’re not speaking. Hold the right Option key and speak when the mic turns green. Release to mute without ending the Voice session.',
     ),
     features: both(
       ['ดูสถานะไมค์ได้จากแถบเมนู', 'เลือกปุ่มลัดและตั้งเวลาพูดสูงสุดได้', 'ถ้าคุณเปิดไมค์ไว้เอง แอปจะไม่ปิดให้'],

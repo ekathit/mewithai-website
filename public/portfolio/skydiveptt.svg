@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720">
+  <title>SkydivePTT — Right Option and the listening indicator</title>
+  <defs>
+    <radialGradient id="sky">
+      <stop stop-color="#133c60"/>
+      <stop offset="1" stop-color="#06142e"/>
+    </radialGradient>
+    <pattern id="dots" width="32" height="32" patternUnits="userSpaceOnUse" x="8" y="8">
+      <circle r="1.6" cx="16" cy="16" fill="#8ae8ff" opacity=".22"/>
+    </pattern>
+    <linearGradient id="signal">
+      <stop stop-color="#6ecaff"/>
+      <stop offset=".5" stop-color="#50ebff"/>
+      <stop offset="1" stop-color="#72fbbb"/>
+    </linearGradient>
+    <linearGradient id="keySide">
+      <stop stop-color="#86a7da"/>
+      <stop offset=".1" stop-color="#b7cfef"/>
+      <stop offset=".84" stop-color="#698ec5"/>
+      <stop offset="1" stop-color="#3c629a"/>
+    </linearGradient>
+    <linearGradient id="keyFace" x2=".5" y2="1">
+      <stop stop-color="#fff"/>
+      <stop offset="1" stop-color="#cde3ff"/>
+    </linearGradient>
+    <linearGradient id="mic" x2=".4" y2="1">
+      <stop stop-color="#b5ffdb"/>
+      <stop offset="1" stop-color="#36ed9f"/>
+    </linearGradient>
+    <radialGradient id="halo">
+      <stop stop-color="#14feb3" stop-opacity=".38"/>
+      <stop offset="1" stop-color="#14feb3" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="soft" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="14"/>
+    </filter>
+    <path id="wave" d="M458 356v8m19-18v28m19-53v78m19-61v44m19-32v20m19-61v102m19-130v158m19-197v236m19-183v130m19-104v78m19-51v24m19-49v74m19-114v154m19-124v94m19-68v42m19-29v16"/>
+  </defs>
+  <path fill="url(#sky)" d="M0 0h1200v720H0z"/>
+  <path fill="url(#dots)" d="M0 0h1200v720H0z"/>
+  <g fill="none" stroke="url(#signal)">
+    <path opacity=".16" stroke-width="2" d="M-50 366Q168 30 600 360T1250 354M-50 354Q168 690 600 360T1250 366"/>
+    <path opacity=".27" d="M-50 370Q145 120 600 360T1250 350M-50 350Q145 600 600 360T1250 370"/>
+    <path opacity=".4" stroke-width="2" stroke-dasharray="3 10" d="M0 360h1200"/>
+  </g>
+  <g transform="translate(285 342) rotate(-10)">
+    <rect x="-149" y="-90" width="298" height="290" rx="52" fill="#01091a" filter="url(#soft)"/>
+    <rect x="-144" y="-132" width="288" height="296" rx="49" fill="url(#keySide)" stroke="#b1d4ff" stroke-width="2"/>
+    <rect x="-144" y="-141" width="288" height="272" rx="48" fill="url(#keyFace)" stroke="#fff" stroke-width="4"/>
+    <rect x="-130" y="-127" width="260" height="244" rx="38" fill="none" stroke="#94adce" stroke-opacity=".25" stroke-width="2"/>
+    <path d="M-66-75h42l51 85h40m-58-85h58" stroke="#0d2b52" fill="none" stroke-width="14" stroke-linejoin="round"/>
+    <text y="80" fill="#0d2b52" text-anchor="middle" font-family="system-ui,sans-serif" font-size="47" font-weight="500">option</text>
+  </g>
+  <g stroke="url(#signal)" stroke-linecap="round" fill="none">
+    <use href="#wave" stroke-width="15" opacity=".65" filter="url(#soft)"/>
+    <use href="#wave" stroke-width="10"/>
+  </g>
+  <g transform="translate(916 360)">
+    <circle r="296" fill="url(#halo)"/>
+    <g stroke="#62ffca" fill="none">
+      <circle r="209" opacity=".28" stroke-width="8" stroke-dasharray="2 14.41"/>
+      <circle r="186" opacity=".34" stroke-width="2"/>
+      <circle r="157" opacity=".8" stroke-width="3" fill="#092838"/>
+    </g>
+    <g fill="url(#mic)" stroke-linecap="round">
+      <rect x="-42" y="-94" width="84" height="135" rx="42"/>
+      <path d="M-70-14v14a70 70 0 0 0 140 0v-14M0 70v30m-34 0h68" fill="none" stroke="#4ef3ad" stroke-width="15"/>
+    </g>
+  </g>
+</svg>

@@ -1,5 +1,6 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
+import { existsSync } from 'node:fs'
 import { projects, publishedProjects, statusLabels } from './portfolio-data.mjs'
 test('publication fails closed for unverified, withheld and unknown-status candidates', () => {
   const approved = { ...projects[0], id: 'approved' }
@@ -27,6 +28,19 @@ test('display ordering does not mutate the source catalog', () => {
   const input = [{ ...projects[0], displayOrder: 8 }, { ...projects[1], displayOrder: 1 }]
   assert.equal(publishedProjects(input)[0].id, projects[1].id)
   assert.equal(input[0].displayOrder, 8)
+})
+test('SkydivePTT shows a tested macOS utility with an illustration and no download or live destination', () => {
+  const ptt = publishedProjects().find(project => project.id === 'skydiveptt')
+  assert.ok(ptt)
+  assert.equal(ptt.status, 'tested')
+  assert.equal(ptt.detailUrl, null)
+  assert.equal(ptt.websiteUrl, undefined)
+  assert.ok(existsSync(`public${ptt.image}`))
+  for (const locale of ['th', 'en']) {
+    assert.match(ptt.shortDescription[locale], /Push-to-Talk.*Skydive.*macOS/)
+    assert.match(ptt.scope[locale], /1002552/)
+    assert.match(ptt.caption[locale], /ภาพประกอบ|illustration/i)
+  }
 })
 test('Boring Things pairs Boiler and Building while keeping the desktop app separate',()=>{
  const catalog=publishedProjects(),group=catalog.filter(p=>p.group==='private-intelligence')

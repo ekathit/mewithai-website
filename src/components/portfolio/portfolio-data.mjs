@@ -2,6 +2,7 @@ const both = (th, en) => ({ th, en })
 export const statusLabels = {
   live: both('เปิดใช้งานแล้ว', 'Live'),
   completed: both('เสร็จสมบูรณ์', 'Completed'),
+  tested: both('ทดสอบในเครื่องแล้ว', 'Tested locally'),
   development: both('กำลังพัฒนา', 'In Development'),
   prototype: both('แนวคิด / ต้นแบบ', 'Concept / Prototype'),
   paused: both('พักโครงการ', 'Paused'),
@@ -87,6 +88,26 @@ export const projects = [
     caption: both('ภาพหน้าจอจริงจาก Local Staging · บันทึก 1 ธ.ค. 2026', 'Actual local Staging screenshot · captured 1 Dec 2026'),
     status: 'live', scope: both('เว็บไซต์เปิดใช้งานแล้ว พร้อมหน้าบริการ ผลงาน เรื่องเล่า และแบบฟอร์มติดต่อที่บันทึกคำขอเข้าระบบ', 'The website is live, with solutions, portfolio, insights and contact forms that save inquiries.'),
     detailUrl: null, websiteUrl: '/', visibility: 'public', verified: true, displayOrder: 6,
+  },
+  {
+    id: 'skydiveptt', title: 'SkydivePTT', category: 'macOS / Menu Bar Utility',
+    shortDescription: both(
+      'Push-to-Talk สำหรับ Skydive บน macOS กดปุ่ม Option ขวาค้างไว้ รอไอคอนไมค์เป็นสีเขียวแล้วพูด ปล่อยปุ่มเพื่อปิดไมค์โดยไม่ต้องจบเซสชัน Voice',
+      'Push-to-Talk for Skydive on macOS. Hold the right Option key and speak when the mic turns green. Release to mute without ending the Voice session.',
+    ),
+    features: both(
+      ['ดูสถานะไมค์ได้จากแถบเมนู', 'เลือกปุ่มลัดและตั้งเวลาพูดสูงสุดได้', 'ถ้าคุณเปิดไมค์ไว้เอง แอปจะไม่ปิดให้'],
+      ['Check mic status in the menu bar', 'Choose a shortcut and set a time limit', 'Only mutes the mic if SkydivePTT turned it on'],
+    ),
+    image: '/portfolio/skydiveptt.svg', imageSize: [1200, 720],
+    imageAlt: both('คลื่นเสียงเชื่อมปุ่ม Option กับไอคอนไมค์สีเขียว', 'A sound wave connects the Option key to a green microphone icon'),
+    caption: both('ภาพประกอบ · Option ขวาเป็นปุ่มลัดเริ่มต้น', 'Illustration · Right Option is the default shortcut'),
+    status: 'tested',
+    scope: both(
+      'ทดสอบ SkydivePTT 1.0.2 กับ Skydive บิลด์ 1002552 ที่ใช้ปุ่มภาษาอังกฤษ โดยเริ่มจากเซสชัน Voice ที่ปิดไมค์อยู่',
+      'Tested SkydivePTT 1.0.2 with Skydive build 1002552 and English controls, starting in a muted Voice session.',
+    ),
+    detailUrl: null, visibility: 'public', verified: true, displayOrder: 7,
   },
 ]
 

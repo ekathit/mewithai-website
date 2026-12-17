@@ -41,7 +41,6 @@ function ProjectCopy({ project, language, index, compact = false, nested = false
 
 export function PortfolioPage({ language, setLanguage }) {
   const th = language === 'th'
-  useInitialSection(window.location.hash === '#mackchain' ? '#mackchain' : '#videos', ['#videos', '#mackchain'].includes(window.location.hash))
   const root = useRef(null)
   const catalog = publishedProjects()
   const websites = ['prothai', 'ioi', 'mewithai'].map(id => catalog.find(project => project.id === id)).filter(Boolean)
@@ -50,10 +49,10 @@ export function PortfolioPage({ language, setLanguage }) {
   const crmProjects = catalog.filter(project => project.group === 'crm-support')
   const individualProjects = catalog.filter(project => !websites.includes(project) && !privateProjects.includes(project) && !boringProjects.includes(project) && !crmProjects.includes(project))
   const projectCount = 2 + privateProjects.length + individualProjects.length
+  const section = window.location.hash
+  useInitialSection(section, ['#videos', '#mackchain'].includes(section) || individualProjects.some(project => section === `#${project.id}`))
   useEffect(() => {
-    const title = document.title
     const landing = document.body.dataset.landing
-    document.title = 'Portfolio — MeWithAI'
     document.body.dataset.landing = 'true'
     const motion = matchMedia('(prefers-reduced-motion: reduce)')
     const observer = 'IntersectionObserver' in window ? new IntersectionObserver(entries => {
@@ -66,7 +65,6 @@ export function PortfolioPage({ language, setLanguage }) {
     root.current?.querySelectorAll('.pf-project').forEach(node => observer?.observe(node))
     return () => {
       observer?.disconnect()
-      document.title = title
       if (landing === undefined) delete document.body.dataset.landing
       else document.body.dataset.landing = landing
     }
@@ -84,6 +82,7 @@ export function PortfolioPage({ language, setLanguage }) {
           <a href="#boring-things">Boring Things</a>
           <a href="#private-intelligence">MeWithAI App</a>
           <a href="#crm-support">CRM Support</a>
+          {individualProjects.map(project => <a key={project.id} href={`#${project.id}`}>{project.title}</a>)}
           <a href="#videos">{th ? 'วิดีโอ' : 'Video'}</a>
           <a href="#books">{th ? 'หนังสือและองค์ความรู้' : 'Books & Knowledge'}</a>
         </nav>

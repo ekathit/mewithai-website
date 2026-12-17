@@ -85,14 +85,15 @@
 /* The Landing globe supplies the same visual language, behind the portfolio copy. */
 .pf-hero-globe{position:absolute;right:-5%;bottom:-32%;width:68%;height:145%;object-fit:cover;object-position:right center;opacity:.42;mask-image:linear-gradient(90deg,transparent,#000 42%);pointer-events:none}
 #mewithai-app{align-items:start}
-#mewithai-app .pf-image-link img{aspect-ratio:auto;object-fit:contain;background:#081121}
+/* Preserve the intrinsic dimensions while loading so later anchors stay in place. */
+#mewithai-app .pf-image-link img{object-fit:contain;background:#081121}
 .pf-preview-options button{font-size:12px}
 .pf-preview-options button:focus-visible{outline-color:var(--mwa-mint)}
 @media(max-width:700px){.pf-hero-globe{width:100%;right:-30%;opacity:.23;mask-image:linear-gradient(90deg,transparent,#000 70%)}.pf-preview-options{gap:7px}.pf-preview-options button{font-size:12px;padding:5px}}
 
 /* Direct category access near the introduction, with comfortable keyboard and touch targets. */
 .pf-quicklinks{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px;max-width:780px}
-.pf-quicklinks>a{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:10px 16px;border:1px solid #32e2ff5c;border-radius:24px;background:#06172db8;color:var(--mwa-text);font-size:13px;line-height:1.5;text-align:center;transition:background .2s,border-color .2s}
+.pf-quicklinks>a{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:10px 12px;border:1px solid #32e2ff5c;border-radius:24px;background:#06172db8;color:var(--mwa-text);font-size:13px;line-height:1.5;text-align:center;transition:background .2s,border-color .2s}
 .pf-quicklinks>a:hover{border-color:var(--mwa-mint);background:#0c2944}
 @media(max-width:700px){.pf-quicklinks{gap:8px;margin-top:23px}.pf-quicklinks>a{padding-inline:13px}}
 /* Real project imagery carries the richness, rather than its surrounding frame. */
